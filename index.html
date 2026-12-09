@@ -306,7 +306,7 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
         <a href="https://liortrumpetacademy.gumroad.com/l/ifcugz">Get the carols →</a>
       </article>
     </div>
-    <div class="more-vids"><a class="btn ghost" href="https://www.youtube.com/@liortrumpetacademy/shorts">More videos on YouTube →</a></div>
+    <div class="more-vids"><a class="btn ghost" id="yt-more" href="https://www.youtube.com/@liortrumpetacademy/shorts">More videos on YouTube →</a></div>
   </div>
 </section>
 
@@ -488,6 +488,14 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
     document.getElementById('r-buy').href = b.buy;
     res.classList.add('show');
   });
+})();
+</script>
+<script>
+(function(){
+  var a=document.getElementById('yt-more');
+  if(a && /Android/i.test(navigator.userAgent)){
+    a.href='intent://www.youtube.com/@liortrumpetacademy/shorts#Intent;scheme=https;package=com.google.android.youtube;S.browser_fallback_url='+encodeURIComponent('https://www.youtube.com/@liortrumpetacademy/shorts')+';end';
+  }
 })();
 </script>
 </body>
