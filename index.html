@@ -130,6 +130,15 @@ details p{margin:.8em 0 0;color:var(--muted)}
 .duets .styles{columns:2;padding-left:1.2em;margin:0 0 1.2em;color:#e4d8b4}
 .duets .row{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:600px){.duets .styles{columns:1}}
+.bp{background:radial-gradient(ellipse at 30% 35%,#2346B8 0%,#12267A 45%,#060d33 100%);color:#F6E3A8}
+.bp h2{color:#F3CF6B}.bp p{color:#F6E3A8}
+.bp .tag{background:linear-gradient(90deg,#C8921E,#FFF4C2,#C8921E);color:#0A1A5C;display:inline-block;margin-bottom:12px}
+.bp .btn{background:linear-gradient(90deg,#C8921E,#F6DA85,#C8921E);color:#0A1A5C}
+.bp .btn.ghost{background:transparent;color:#F3CF6B;border-color:#F3CF6B}
+.bp .price{color:#F3CF6B}
+.bp .styles{columns:2;padding-left:1.2em;margin:0 0 1.2em;color:#F6E3A8}
+.bp .row{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){.bp .styles{columns:1}}
 .xmas{background:linear-gradient(160deg,#E3122F,#5C0012);color:#fff}
 .xmas p{color:#FFE7EA}
 .xmas .tag{background:#FFD54A;color:#5C0012;display:inline-block;margin-bottom:12px}
@@ -327,6 +336,23 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
   </div>
 </section>
 
+<section id="bends" class="bp">
+  <div class="wrap free">
+    <img src="bends-pedals.jpg" alt="Cover of Lip Bends and Pedal Tones" width="480" height="621">
+    <div>
+      <span class="tag">New book</span>
+      <h2>Lip Bends &amp; Pedal Tones</h2>
+      <p>Advanced studies for sound, air and embouchure. Pedal tones step by step, lip bends in every register, always combined with slurs, and three original studies. Advanced and Advanced Plus levels. A 45-page PDF.</p>
+      <ul class="styles"><li>Pedal tones from F down to the pedal F#</li><li>Half-step and whole-step bends</li><li>Bends followed by the real note</li><li>Trumpet and mouthpiece work</li><li>Range from the pedal tones to high C</li><li>Three original studies</li><li>Breathing and warm-down</li><li>Practice plans: 15, 30 and 45 minutes</li></ul>
+      <div class="price">$17</div>
+      <div class="row">
+        <a class="btn" data-buy="bends" href="https://liortrumpetacademy.gumroad.com/l/rtwqyjf?wanted=true">Buy now</a>
+        <button class="btn ghost" type="button" data-look="bp">Look inside</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="christmas" class="xmas">
   <div class="wrap free">
     <img src="christmas.jpg" alt="Cover of Christmas Duets for Trumpet" width="480" height="621">
@@ -443,6 +469,7 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
     b3: {title:'Book 3: Advanced Plus', price:'$18', img:'advanced-plus.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/hpwgdu?wanted=true', pages:3,
          text:'Wide slurs, two-octave scales, double and triple tonguing, mixed meter, and concert studies. For strong players working on range and speed.'},
     du: {title:'Advanced Trumpet Duets', price:'$19', img:'duets.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/pwbipz?wanted=true', pages:3, text:''},
+    bp: {title:'Lip Bends & Pedal Tones', price:'$17', img:'bends-pedals.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/rtwqyjf?wanted=true', pages:3, text:''},
     xm: {title:'Christmas Duets for Trumpet', price:'$9', img:'christmas.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/ifcugz?wanted=true', pages:2, text:''}
   };
   var dlg = document.getElementById('look'), pages = document.getElementById('look-pages');
