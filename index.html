@@ -345,7 +345,7 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
         <a href="https://liortrumpetacademy.gumroad.com/l/ifcugz">Get the carols →</a>
       </article>
       <article class="vid">
-        <video controls preload="none" playsinline poster="video-carols.jpg" src="video-carols.mp4?v=2"></video>
+        <video controls preload="none" playsinline poster="video-carols.jpg" src="video-carols%20(1).mp4"></video>
         <h3>One carol, $2.99</h3>
         <p>Each Christmas duet on its own.</p>
         <a href="#christmas">Pick a carol →</a>
@@ -585,7 +585,7 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
       pages.innerHTML = '';
       for (var i = 1; i <= b.pages; i++) {
         var im = document.createElement('img');
-        im.src = 'look-' + k + '-' + i + '.jpg?v=2'; im.alt = b.title + ', sample page ' + i; im.loading = 'lazy';
+        im.src = 'look-' + k + '-' + i + (/^b[123]$/.test(k) ? '%20(2)' : '%20(1)') + '.jpg'; im.alt = b.title + ', sample page ' + i; im.loading = 'lazy';
         pages.appendChild(im);
       }
       if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
