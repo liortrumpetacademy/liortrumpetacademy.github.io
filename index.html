@@ -114,6 +114,12 @@ legend{font-weight:700;padding:0 6px}
 .free img{width:100%;height:auto;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
 .free .tag{display:inline-block;margin-bottom:12px}
 @media(max-width:600px){.free{grid-template-columns:1fr}.free img{max-width:220px}}
+.free2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:22px}
+.fw{display:flex;flex-direction:column;align-items:flex-start}
+.fw img{width:100%;max-width:240px;height:auto;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.35);margin-bottom:16px}
+.fw h3{margin:0 0 8px}
+.fw p{flex:1;margin:0 0 16px}
+@media(max-width:600px){.free2{gap:16px}.fw h3{font-size:1rem}.fw p{font-size:.85rem}.fw .btn{padding-left:14px;padding-right:14px;font-size:.9rem}}
 ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
 ol.steps li{counter-increment:s;border-left:3px solid var(--brass);padding-left:16px}
 ol.steps li::before{content:counter(s);font:800 2rem Fraunces,serif;color:var(--brass);display:block}
@@ -161,7 +167,7 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
     <div class="row">
       <a class="btn" href="#shop">Shop the books</a>
       <a class="btn ghost" href="#quiz">Which book is for me?</a>
-      <a class="btn ghost" href="#free">Free warm-up</a>
+      <a class="btn ghost" href="#free">Free warm-ups</a>
       <a class="btn ghost" href="#lessons">Lessons</a>
     </div>
   </div>
@@ -371,13 +377,23 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
 </section>
 
 <section id="free" class="lead">
-  <div class="wrap free">
-    <img src="warmup.jpg" alt="Cover of the Free 5-Minute Legato Warm-Up" width="480" height="621">
-    <div>
-      <span class="tag">Free</span>
-      <h2>Get a free legato warm-up</h2>
-      <p>Five easy minutes a day: mouthpiece buzzing, long tones, legato slurs, and legato scales in all 12 keys. A 7-page PDF, free to download.</p>
-      <a class="btn" href="https://liortrumpetacademy.gumroad.com/l/imvka?wanted=true">Get it free</a>
+  <div class="wrap">
+    <span class="tag">Free</span>
+    <h2>Free warm-ups</h2>
+    <p>Two free PDF warm-ups. Pick the one that fits your level.</p>
+    <div class="free2">
+      <div class="fw">
+        <img src="warmup.jpg" alt="Cover of the Free 5-Minute Legato Warm-Up" width="480" height="621" loading="lazy">
+        <h3>5-Minute Legato Warm-Up</h3>
+        <p>Five easy minutes a day. Mouthpiece buzzing, long tones, legato slurs and legato scales in all 12 keys. 7 pages.</p>
+        <a class="btn" data-goatcounter-click="free-legato" href="https://liortrumpetacademy.gumroad.com/l/imvka?wanted=true">Get it free</a>
+      </div>
+      <div class="fw">
+        <img src="warmup-advanced.jpg" alt="Cover of the Daily Warm-Up for Advanced Trumpet" width="480" height="621" loading="lazy">
+        <h3>Daily Warm-Up for Advanced Trumpet</h3>
+        <p>15 minutes for Advanced and Advanced Plus players. Mouthpiece, pedal tones, bends, slurs, soft tonguing and fingers. 14 pages.</p>
+        <a class="btn" data-goatcounter-click="free-advanced" href="https://liortrumpetacademy.gumroad.com/l/kwqlip?wanted=true">Get it free</a>
+      </div>
     </div>
   </div>
 </section>
