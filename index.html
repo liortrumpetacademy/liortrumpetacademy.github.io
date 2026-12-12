@@ -101,7 +101,14 @@ legend{font-weight:700;padding:0 6px}
 #result p{color:var(--muted)}
 @media(max-width:560px){#result{grid-template-columns:1fr}#result img{width:120px}}
 
-.vids{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(max(200px,calc((100% - 44px)/3)),1fr))}
+.vids,.xgrid{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.vids>*,.xgrid>*{scroll-snap-align:start;flex:0 0 auto}
+.vids>.vid{width:250px}
+.hrow{position:relative}
+.rbtn{position:absolute;top:38%;z-index:2;width:48px;height:48px;border-radius:50%;border:none;background:rgba(20,20,30,.78);color:#fff;font-size:26px;line-height:48px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.rbtn.l{left:-14px}.rbtn.r{right:-14px}
+.swipe{font-size:.9rem;opacity:.7;margin:6px 0 0}
+@media(max-width:700px){.vids>.vid{width:68vw}.rbtn{display:none}}
 .vid{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column}
 .vid video{width:100%;aspect-ratio:9/16;border-radius:12px;background:#000;display:block}
 .vid h3{font-size:1.1rem;margin:12px 4px 4px}
@@ -156,13 +163,14 @@ details p{margin:.8em 0 0;color:var(--muted)}
 @media(max-width:600px){.xmas .songs{columns:1}}
 .xsingles{margin-top:44px}
 .xh{color:#FFD54A;font-size:1.4rem;margin:0 0 6px}
-.xgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:18px}
+.xgrid{margin-top:18px}
+.xgrid>.xd{width:210px}
 .xd{display:flex;flex-direction:column;align-items:flex-start}
 .xd img{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.35);margin-bottom:10px}
 .xd h3{font-size:1rem;margin:0 0 4px;color:#fff;flex:1}
 .xd .xp{color:#FFD54A;font-weight:700;margin-bottom:10px}
 .xd .btn{padding:10px 22px;font-size:.95rem}
-@media(max-width:700px){.xgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:700px){.xgrid>.xd{width:42vw}}
 footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
@@ -292,7 +300,14 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
   <div class="wrap">
     <h2>Watch and learn</h2>
     <p>Short lessons with Lior, and a listen to the duet books.</p>
+    <div class="hrow"><button class="rbtn l" aria-label="Scroll left">‹</button><button class="rbtn r" aria-label="Scroll right">›</button>
     <div class="vids">
+      <article class="vid">
+        <video controls preload="none" playsinline poster="video-lipbends.jpg" src="video-lipbends.mp4"></video>
+        <h3>Lip bends in one minute</h3>
+        <p>For a richer, darker sound.</p>
+        <a href="https://liortrumpetacademy.gumroad.com/l/kwqlip?wanted=true">Free Daily Warm-Up →</a>
+      </article>
       <article class="vid">
         <video controls preload="none" playsinline poster="video-lipslurs.jpg" src="video-lipslurs.mp4"></video>
         <h3>Lip slurs in 30 seconds</h3>
@@ -329,7 +344,14 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
         <p>8 carols to play together.</p>
         <a href="https://liortrumpetacademy.gumroad.com/l/ifcugz">Get the carols →</a>
       </article>
-    </div>
+      <article class="vid">
+        <video controls preload="none" playsinline poster="video-carols.jpg" src="video-carols.mp4"></video>
+        <h3>One carol, $2.99</h3>
+        <p>Each Christmas duet on its own.</p>
+        <a href="#christmas">Pick a carol →</a>
+      </article>
+    </div></div>
+    <p class="swipe">Swipe for more videos</p>
     <div class="more-vids"><a class="btn ghost" id="yt-more" href="https://www.youtube.com/@liortrumpetacademy/shorts">More videos on YouTube →</a></div>
   </div>
 </section>
@@ -386,6 +408,7 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
   <div class="wrap xsingles">
     <h3 class="xh">Or get a single carol</h3>
     <p>Each duet on its own: one page, PDF, $2.99. The full book with all eight is the better deal.</p>
+    <div class="hrow"><button class="rbtn l" aria-label="Scroll left">‹</button><button class="rbtn r" aria-label="Scroll right">›</button>
     <div class="xgrid">
       <div class="xd">
         <img src="xd-jingle-bells.jpg" alt="Jingle Bells trumpet duet" width="300" height="300" loading="lazy">
@@ -435,7 +458,8 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
         <div class="xp">$2.99</div>
         <a class="btn" data-goatcounter-click="buy-xd-silent-night" href="https://liortrumpetacademy.gumroad.com/l/uromhi?wanted=true">Buy</a>
       </div>
-    </div>
+    </div></div>
+    <p class="swipe">Swipe to see all eight</p>
   </div>
 </section>
 
@@ -605,5 +629,10 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
 })();
 </script>
 <script data-goatcounter="https://liortrumpetacademy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('.hrow').forEach(function(r){var t=r.querySelector('.vids,.xgrid'),bl=r.querySelector('.rbtn.l'),br=r.querySelector('.rbtn.r');if(!t||!bl||!br)return;
+bl.onclick=function(){t.scrollBy({left:-t.clientWidth*.8,behavior:'smooth'})};
+br.onclick=function(){t.scrollBy({left:t.clientWidth*.8,behavior:'smooth'})};});
+</script>
 </body>
 </html>
