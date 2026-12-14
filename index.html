@@ -1,12 +1,37 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+
+<html data-lta-lang="en" dir="ltr" lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Lior Trumpet Academy | Trumpet Lessons and Method Books</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="description" content="Trumpet method books (PDF) and private online trumpet lessons: lip slurs, lip bends, pedal tones, tonguing and daily warm-ups. More than 25 years of teaching in Germany and Austria."/>
+<link rel="canonical" href="https://liortrumpetacademy.github.io/"/>
+<link rel="alternate" hreflang="en" href="https://liortrumpetacademy.github.io/"/>
+<link rel="alternate" hreflang="ja" href="https://liortrumpetacademy.github.io/ja/"/>
+<link rel="alternate" hreflang="ko" href="https://liortrumpetacademy.github.io/ko/"/>
+<link rel="alternate" hreflang="zh-Hans" href="https://liortrumpetacademy.github.io/zh-cn/"/>
+<link rel="alternate" hreflang="zh-Hant" href="https://liortrumpetacademy.github.io/zh-tw/"/>
+<link rel="alternate" hreflang="x-default" href="https://liortrumpetacademy.github.io/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Lior Trumpet Academy"/>
+<meta property="og:title" content="Lior Trumpet Academy | Trumpet Lessons and Method Books"/>
+<meta property="og:description" content="Trumpet method books (PDF) and private online trumpet lessons: lip slurs, lip bends, pedal tones, tonguing and daily warm-ups. More than 25 years of teaching in Germany and Austria."/>
+<meta property="og:url" content="https://liortrumpetacademy.github.io/"/>
+<meta property="og:image" content="https://liortrumpetacademy.github.io/bundle%20(1).jpg"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:locale:alternate" content="ja_JP"/>
+<meta property="og:locale:alternate" content="ko_KR"/>
+<meta property="og:locale:alternate" content="zh_CN"/>
+<meta property="og:locale:alternate" content="zh_TW"/>
+<script>window.LTA_BASE="";</script>
+<script>(function(){try{var m={ja:'ja/',ko:'ko/','zh-Hans':'zh-cn/','zh-Hant':'zh-tw/'},q=(location.search.match(/[?&]lang=([A-Za-z-]+)/)||[])[1];
+if(q){if(m[q])localStorage.setItem('lta-lang',q);else if(q==='en')localStorage.setItem('lta-lang','en');}
+var l=q||localStorage.getItem('lta-lang');if(m[l])location.replace(m[l]+location.hash);}catch(e){}})();</script>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{
   --bg:#EDF1F4; --surface:#FFFFFF; --ink:#12262B; --muted:#51656B; --line:#CBD5DA;
@@ -173,421 +198,443 @@ details p{margin:.8em 0 0;color:var(--muted)}
 @media(max-width:700px){.xgrid>.xd{width:42vw}}
 footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+
+/* language selector and translated editions */
+.lang{position:fixed;top:12px;right:12px;z-index:50;font:500 15px/1 Figtree,system-ui,sans-serif}
+#lang-btn{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.95);color:#1f2430;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18);font:inherit}
+#lang-btn:hover{background:#fff}
+#lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:170px;background:#fff;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.25);padding:6px;margin:0;list-style:none;display:flex;flex-direction:column}
+#lang-menu[hidden]{display:none}
+#lang-menu a{display:block;padding:11px 14px;border-radius:8px;color:#1f2430;text-decoration:none;font:500 16px/1.2 system-ui,sans-serif}
+#lang-menu a:hover,#lang-menu a:focus-visible{background:#f2efe8;outline:2px solid #B07A0F;outline-offset:-2px}
+#lang-menu a[aria-current="page"]{font-weight:700;background:#f7f1e3}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#lang-btn:focus-visible{outline:3px solid #B07A0F;outline-offset:2px}
+.lang-banner{background:#fff6dc;color:#5b4310;text-align:center;padding:12px 16px;font-size:.95rem;border-bottom:1px solid #eedfae}
+.duets .row,.bp .row,.xmas .row{flex-wrap:wrap}
+.ed-note{flex-basis:100%;width:100%;margin:8px 0 0;font-size:.85rem;line-height:1.45;opacity:.85}
+.opts label span{margin-left:.35em}
+html:lang(ko) body{word-break:keep-all}
+@media(max-width:600px){.lang{top:8px;right:8px;font-size:14px}#lang-btn{padding:8px 12px}}
+html:lang(ja) body{font-family:Figtree,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",Meiryo,sans-serif}
+html:lang(ko) body{font-family:Figtree,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+html:lang(zh-Hans) body{font-family:Figtree,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+html:lang(zh-Hant) body{font-family:Figtree,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{font-family:Fraunces,"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif}
+html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3{font-family:Fraunces,"Noto Serif KR","AppleMyungjo",serif}
+html:lang(zh-Hans) h1,html:lang(zh-Hans) h2,html:lang(zh-Hans) h3{font-family:Fraunces,"Noto Serif SC","Songti SC",serif}
+html:lang(zh-Hant) h1,html:lang(zh-Hant) h2,html:lang(zh-Hant) h3{font-family:Fraunces,"Noto Serif TC","Songti TC",serif}
 </style>
 </head>
 <body>
-
 <header class="hero">
-  <div class="wrap">
-    <h1>Play trumpet with confidence,<br>one step at a time</h1>
-    <p>Trumpet method books and private online lessons from Lior Trumpet Academy, with more than 25 years of teaching experience in Germany and Austria.</p>
-    <div class="row">
-      <a class="btn" href="#shop">Shop the books</a>
-      <a class="btn ghost" href="#quiz">Which book is for me?</a>
-      <a class="btn ghost" href="#free">Free warm-ups</a>
-      <a class="btn ghost" href="#lessons">Lessons</a>
-    </div>
-  </div>
-  <svg class="staff" viewBox="0 0 1000 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <line x1="0" y1="30" x2="1000" y2="30"/><line x1="0" y1="45" x2="1000" y2="45"/><line x1="0" y1="60" x2="1000" y2="60"/><line x1="0" y1="75" x2="1000" y2="75"/><line x1="0" y1="90" x2="1000" y2="90"/>
-    <g class="n"><ellipse cx="180" cy="75" rx="11" ry="8"/><ellipse cx="330" cy="52" rx="11" ry="8"/><ellipse cx="480" cy="37" rx="11" ry="8"/><ellipse cx="640" cy="60" rx="11" ry="8"/><ellipse cx="800" cy="30" rx="11" ry="8"/></g>
-    <g class="s"><line x1="191" y1="75" x2="191" y2="30"/><line x1="341" y1="52" x2="341" y2="8"/><line x1="491" y1="37" x2="491" y2="-8"/><line x1="651" y1="60" x2="651" y2="16"/><line x1="811" y1="30" x2="811" y2="-14"/></g>
-  </svg>
+<div class="wrap">
+<h1 data-i18n="t001">Play trumpet with confidence,<br/>one step at a time</h1>
+<p data-i18n="t002">Trumpet method books and private online lessons from Lior Trumpet Academy, with more than 25 years of teaching experience in Germany and Austria.</p>
+<div class="row">
+<a class="btn" data-i18n="t003" href="#shop">Shop the books</a>
+<a class="btn ghost" data-i18n="t004" href="#quiz">Which book is for me?</a>
+<a class="btn ghost" data-i18n="t005" href="#free">Free warm-ups</a>
+<a class="btn ghost" data-i18n="t006" href="#lessons">Lessons</a>
+</div>
+</div>
+<svg aria-hidden="true" class="staff" preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 120">
+<line x1="0" x2="1000" y1="30" y2="30"></line><line x1="0" x2="1000" y1="45" y2="45"></line><line x1="0" x2="1000" y1="60" y2="60"></line><line x1="0" x2="1000" y1="75" y2="75"></line><line x1="0" x2="1000" y1="90" y2="90"></line>
+<g class="n"><ellipse cx="180" cy="75" rx="11" ry="8"></ellipse><ellipse cx="330" cy="52" rx="11" ry="8"></ellipse><ellipse cx="480" cy="37" rx="11" ry="8"></ellipse><ellipse cx="640" cy="60" rx="11" ry="8"></ellipse><ellipse cx="800" cy="30" rx="11" ry="8"></ellipse></g>
+<g class="s"><line x1="191" x2="191" y1="75" y2="30"></line><line x1="341" x2="341" y1="52" y2="8"></line><line x1="491" x2="491" y1="37" y2="-8"></line><line x1="651" x2="651" y1="60" y2="16"></line><line x1="811" x2="811" y1="30" y2="-14"></line></g>
+</svg>
 </header>
-
 <main>
-<section id="shop" class="shop">
-  <div class="wrap">
-    <h2>The Complete Trumpet Method</h2>
-    <p>Three PDF method books with original music, written in Bb trumpet pitch. Each book covers warm-ups, flexibility, scales, tonguing, rhythm, and short pieces, at its own level. Instant download. Open "Look inside" to see real pages first.</p>
-    <div class="books">
-      <article class="book">
-        <img src="beginner%20(1).jpg" alt="Cover of Complete Trumpet Method, Book 1: Beginner" width="480" height="621">
-        <p class="lvl">Book 1</p>
-        <h3>Beginner</h3>
-        <p>Breath, buzzing, and long tones. First slurs and your first notes, from low G up to G. Scales, arpeggios, tonguing, rhythm, melodies, and duets to play with your teacher. 22 pages.</p>
-        <div class="price">$12</div>
-        <div class="actions">
-          <a class="btn" data-buy="beginner" data-goatcounter-click="buy-beginner" href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true">Buy now</a>
-          <button class="btn ghost small" type="button" data-look="b1">Look inside</button>
-        </div>
-      </article>
-      <article class="book">
-        <img src="advanced%20(1).jpg" alt="Cover of Complete Trumpet Method, Book 2: Advanced" width="480" height="621">
-        <p class="lvl">Book 2</p>
-        <h3>Advanced</h3>
-        <p>Flexibility on every fingering, pedal tones from F down to pedal C, lip bends, major and minor scales in all common keys, double tonguing, and three musical studies. 26 pages.</p>
-        <div class="price">$14</div>
-        <div class="actions">
-          <a class="btn" data-buy="advanced" data-goatcounter-click="buy-advanced" href="https://liortrumpetacademy.gumroad.com/l/qpacur?wanted=true">Buy now</a>
-          <button class="btn ghost small" type="button" data-look="b2">Look inside</button>
-        </div>
-      </article>
-      <article class="book">
-        <img src="advanced-plus%20(1).jpg" alt="Cover of Complete Trumpet Method, Book 3: Advanced Plus" width="480" height="621">
-        <p class="lvl">Book 3</p>
-        <h3>Advanced Plus</h3>
-        <p>Chromatic long tones, wide slurs, extended bends, two-octave scales, double and triple tonguing, mixed meter, and three concert studies. A full chapter of pedal tones from F down to pedal C. 29 pages.</p>
-        <div class="price">$18</div>
-        <div class="actions">
-          <a class="btn" data-buy="advanced-plus" data-goatcounter-click="buy-advanced-plus" href="https://liortrumpetacademy.gumroad.com/l/hpwgdu?wanted=true">Buy now</a>
-          <button class="btn ghost small" type="button" data-look="b3">Look inside</button>
-        </div>
-      </article>
-    </div>
-    <div class="bundle">
-      <img src="bundle%20(1).jpg" alt="All three Complete Trumpet Method books" width="960" height="540">
-      <div>
-        <span class="tag">Best value</span>
-        <h3>All three books</h3>
-        <p>The full method from the first note to concert studies. Move up a level whenever you are ready.</p>
-        <div class="price">$36 <s>$44</s></div>
-        <a class="btn" data-buy="bundle" data-goatcounter-click="buy-bundle" href="https://liortrumpetacademy.gumroad.com/l/yjsou?wanted=true">Buy all three</a>
-      </div>
-    </div>
-  </div>
+<div class="lang-banner" hidden="" id="lang-banner"></div>
+<section class="shop" id="shop">
+<div class="wrap">
+<h2 data-i18n="t007">The Complete Trumpet Method</h2>
+<p data-i18n="t008">Three PDF method books with original music, written in Bb trumpet pitch. Each book covers warm-ups, flexibility, scales, tonguing, rhythm, and short pieces, at its own level. Instant download. Open "Look inside" to see real pages first.</p>
+<div class="books">
+<article class="book">
+<img alt="Cover of Complete Trumpet Method, Book 1: Beginner" height="621" src="beginner%20(1).jpg" width="480" data-product-img="beginner"/>
+<p class="lvl" data-i18n="t009">Book 1</p>
+<h3 data-i18n="t010">Beginner</h3>
+<p data-i18n="t011">Breath, buzzing, and long tones. First slurs and your first notes, from low G up to G. Scales, arpeggios, tonguing, rhythm, melodies, and duets to play with your teacher. 22 pages.</p>
+<div class="price">$12</div>
+<div class="actions">
+<a class="btn" data-buy="beginner" data-goatcounter-click="buy-beginner" data-i18n="t012" href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true" data-product="beginner" data-note="1">Buy now</a>
+<button class="btn ghost small" data-i18n="t013" data-look="b1" type="button">Look inside</button>
+</div>
+</article>
+<article class="book">
+<img alt="Cover of Complete Trumpet Method, Book 2: Advanced" height="621" src="advanced%20(1).jpg" width="480" data-product-img="advanced"/>
+<p class="lvl" data-i18n="t014">Book 2</p>
+<h3 data-i18n="t015">Advanced</h3>
+<p data-i18n="t016">Flexibility on every fingering, pedal tones from F down to pedal C, lip bends, major and minor scales in all common keys, double tonguing, and three musical studies. 26 pages.</p>
+<div class="price">$14</div>
+<div class="actions">
+<a class="btn" data-buy="advanced" data-goatcounter-click="buy-advanced" data-i18n="t012" href="https://liortrumpetacademy.gumroad.com/l/qpacur?wanted=true" data-product="advanced" data-note="1">Buy now</a>
+<button class="btn ghost small" data-i18n="t013" data-look="b2" type="button">Look inside</button>
+</div>
+</article>
+<article class="book">
+<img alt="Cover of Complete Trumpet Method, Book 3: Advanced Plus" height="621" src="advanced-plus%20(1).jpg" width="480" data-product-img="advanced-plus"/>
+<p class="lvl" data-i18n="t017">Book 3</p>
+<h3 data-i18n="t018">Advanced Plus</h3>
+<p data-i18n="t019">Chromatic long tones, wide slurs, extended bends, two-octave scales, double and triple tonguing, mixed meter, and three concert studies. A full chapter of pedal tones from F down to pedal C. 29 pages.</p>
+<div class="price">$18</div>
+<div class="actions">
+<a class="btn" data-buy="advanced-plus" data-goatcounter-click="buy-advanced-plus" data-i18n="t012" href="https://liortrumpetacademy.gumroad.com/l/hpwgdu?wanted=true" data-product="advanced-plus" data-note="1">Buy now</a>
+<button class="btn ghost small" data-i18n="t013" data-look="b3" type="button">Look inside</button>
+</div>
+</article>
+</div>
+<div class="bundle">
+<img alt="All three Complete Trumpet Method books" height="540" src="bundle%20(1).jpg" width="960" data-product-img="bundle"/>
+<div>
+<span class="tag" data-i18n="t020">Best value</span>
+<h3 data-i18n="t021">All three books</h3>
+<p data-i18n="t022">The full method from the first note to concert studies. Move up a level whenever you are ready.</p>
+<div class="price">$36 <s>$44</s></div>
+<a class="btn" data-buy="bundle" data-goatcounter-click="buy-bundle" data-i18n="t023" href="https://liortrumpetacademy.gumroad.com/l/yjsou?wanted=true" data-product="bundle" data-note="1">Buy all three</a>
+</div>
+</div>
+</div>
 </section>
-
-<section id="quiz" class="quiz">
-  <div class="wrap">
-    <h2>Which book is for me?</h2>
-    <p>Answer three quick questions and get a recommendation, with the chapters that match your goals.</p>
-    <form id="qform">
-      <div class="qs">
-        <fieldset>
-          <legend>1. How long have you been playing trumpet?</legend>
-          <div class="opts">
-            <label><input type="radio" name="q1" value="0"> Less than 2 years</label>
-            <label><input type="radio" name="q1" value="1"> 2 to 5 years</label>
-            <label><input type="radio" name="q1" value="2"> More than 5 years</label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>2. What is your comfortable range?</legend>
-          <div class="opts">
-            <label><input type="radio" name="q2" value="0"> Up to the G on top of the staff</label>
-            <label><input type="radio" name="q2" value="1"> Up to high C</label>
-            <label><input type="radio" name="q2" value="2"> Above high C</label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>3. What do you want to improve? (choose one or more)</legend>
-          <div class="opts">
-            <label><input type="checkbox" name="goal" value="sound"> Sound and breathing</label>
-            <label><input type="checkbox" name="goal" value="flex"> Flexibility</label>
-            <label><input type="checkbox" name="goal" value="tech"> Technique and scales</label>
-            <label><input type="checkbox" name="goal" value="speed"> Speed and tonguing</label>
-            <label><input type="checkbox" name="goal" value="range"> Range</label>
-            <label><input type="checkbox" name="goal" value="read"> Rhythm and reading</label>
-          </div>
-        </fieldset>
-      </div>
-    </form>
-    <div id="result" aria-live="polite">
-      <img id="r-img" src="beginner%20(1).jpg" alt="">
-      <div>
-        <p class="lvl" style="margin:0;font-weight:700;color:var(--brass)">Our recommendation</p>
-        <h3 id="r-title">Book 1: Beginner</h3>
-        <p id="r-text"></p>
-        <ul id="r-goals" style="margin:0 0 1.2em;padding-left:1.2em;color:var(--muted)"></ul>
-        <a class="btn" id="r-buy" href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true">Buy now</a>
-      </div>
-    </div>
-  </div>
+<section class="quiz" id="quiz">
+<div class="wrap">
+<h2 data-i18n="t004">Which book is for me?</h2>
+<p data-i18n="t024">Answer three quick questions and get a recommendation, with the chapters that match your goals.</p>
+<form id="qform">
+<div class="qs">
+<fieldset>
+<legend data-i18n="t025">1. How long have you been playing trumpet?</legend>
+<div class="opts">
+<label><input name="q1" type="radio" value="0"/><span data-i18n="t026">Less than 2 years</span></label>
+<label><input name="q1" type="radio" value="1"/><span data-i18n="t027">2 to 5 years</span></label>
+<label><input name="q1" type="radio" value="2"/><span data-i18n="t028">More than 5 years</span></label>
+</div>
+</fieldset>
+<fieldset>
+<legend data-i18n="t029">2. What is your comfortable range?</legend>
+<div class="opts">
+<label><input name="q2" type="radio" value="0"/><span data-i18n="t030">Up to the G on top of the staff</span></label>
+<label><input name="q2" type="radio" value="1"/><span data-i18n="t031">Up to high C</span></label>
+<label><input name="q2" type="radio" value="2"/><span data-i18n="t032">Above high C</span></label>
+</div>
+</fieldset>
+<fieldset>
+<legend data-i18n="t033">3. What do you want to improve? (choose one or more)</legend>
+<div class="opts">
+<label><input name="goal" type="checkbox" value="sound"/><span data-i18n="t034">Sound and breathing</span></label>
+<label><input name="goal" type="checkbox" value="flex"/><span data-i18n="t035">Flexibility</span></label>
+<label><input name="goal" type="checkbox" value="tech"/><span data-i18n="t036">Technique and scales</span></label>
+<label><input name="goal" type="checkbox" value="speed"/><span data-i18n="t037">Speed and tonguing</span></label>
+<label><input name="goal" type="checkbox" value="range"/><span data-i18n="t038">Range</span></label>
+<label><input name="goal" type="checkbox" value="read"/><span data-i18n="t039">Rhythm and reading</span></label>
+</div>
+</fieldset>
+</div>
+</form>
+<div aria-live="polite" id="result">
+<img alt="" id="r-img" src="beginner%20(1).jpg"/>
+<div>
+<p class="lvl" data-i18n="t040" style="margin:0;font-weight:700;color:var(--brass)">Our recommendation</p>
+<h3 id="r-title">Book 1: Beginner</h3>
+<p id="r-text"></p>
+<ul id="r-goals" style="margin:0 0 1.2em;padding-left:1.2em;color:var(--muted)"></ul>
+<a class="btn" data-i18n="t012" href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true" id="r-buy" data-product="beginner">Buy now</a>
+</div>
+</div>
+</div>
 </section>
-
 <section id="watch">
-  <div class="wrap">
-    <h2>Watch and learn</h2>
-    <p>Short lessons with Lior, and a listen to the duet books.</p>
-    <div class="hrow"><button class="rbtn l" aria-label="Scroll left">‹</button><button class="rbtn r" aria-label="Scroll right">›</button>
-    <div class="vids">
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-lipbends.jpg" src="video-lipbends.mp4"></video>
-        <h3>Lip bends in one minute</h3>
-        <p>For a richer, darker sound.</p>
-        <a href="https://liortrumpetacademy.gumroad.com/l/kwqlip?wanted=true">Free Daily Warm-Up →</a>
-      </article>
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-lipslurs.jpg" src="video-lipslurs.mp4"></video>
-        <h3>Lip slurs in 30 seconds</h3>
-        <p>A smoother, more flexible sound.</p>
-        <a href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true">From Book 1 →</a>
-      </article>
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-breathing.jpg" src="video-breathing.mp4"></video>
-        <h3>3 breathing mistakes</h3>
-        <p>And how beginners can fix them.</p>
-        <a href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true">From Book 1 →</a>
-      </article>
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-buzzing.jpg" src="video-buzzing.mp4"></video>
-        <h3>Mouthpiece buzzing</h3>
-        <p>The 20-second warm-up before you play.</p>
-        <a href="https://liortrumpetacademy.gumroad.com/l/imvka?wanted=true">Free warm-up →</a>
-      </article>
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-triple.jpg" src="video-triple.mp4"></video>
-        <h3>Triple tonguing</h3>
-        <p>Ta-Ta-Ka for fast triplets.</p>
-        <a href="https://liortrumpetacademy.gumroad.com/l/hpwgdu?wanted=true">From Book 3 →</a>
-      </article>
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-duets.jpg" src="video-duets.mp4"></video>
-        <h3>Advanced Trumpet Duets</h3>
-        <p>21 original duets in 21 styles.</p>
-        <a href="https://liortrumpetacademy.gumroad.com/l/pwbipz">Get the duets →</a>
-      </article>
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-christmas.jpg" src="video-christmas.mp4"></video>
-        <h3>Christmas Duets</h3>
-        <p>8 carols to play together.</p>
-        <a href="https://liortrumpetacademy.gumroad.com/l/ifcugz">Get the carols →</a>
-      </article>
-      <article class="vid">
-        <video controls preload="none" playsinline poster="video-carols.jpg" src="video-carols%20(1).mp4"></video>
-        <h3>One carol, $2.99</h3>
-        <p>Each Christmas duet on its own.</p>
-        <a href="#christmas">Pick a carol →</a>
-      </article>
-    </div></div>
-    <p class="swipe">Swipe for more videos</p>
-    <div class="more-vids"><a class="btn ghost" id="yt-more" href="https://www.youtube.com/@liortrumpetacademy/shorts">More videos on YouTube →</a></div>
-  </div>
+<div class="wrap">
+<h2 data-i18n="t041">Watch and learn</h2>
+<p data-i18n="t042">Short lessons with Lior, and a listen to the duet books.</p>
+<div class="hrow"><button aria-label="Scroll left" class="rbtn l">‹</button><button aria-label="Scroll right" class="rbtn r">›</button>
+<div class="vids">
+<article class="vid">
+<video controls="" playsinline="" poster="video-lipbends.jpg" preload="none" src="video-lipbends.mp4"></video>
+<h3 data-i18n="t043">Lip bends in one minute</h3>
+<p data-i18n="t044">For a richer, darker sound.</p>
+<a data-i18n="t045" href="https://liortrumpetacademy.gumroad.com/l/kwqlip?wanted=true" data-product="free-advanced">Free Daily Warm-Up →</a>
+</article>
+<article class="vid">
+<video controls="" playsinline="" poster="video-lipslurs.jpg" preload="none" src="video-lipslurs.mp4"></video>
+<h3 data-i18n="t046">Lip slurs in 30 seconds</h3>
+<p data-i18n="t047">A smoother, more flexible sound.</p>
+<a data-i18n="t048" href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true" data-product="beginner">From Book 1 →</a>
+</article>
+<article class="vid">
+<video controls="" playsinline="" poster="video-breathing.jpg" preload="none" src="video-breathing.mp4"></video>
+<h3 data-i18n="t049">3 breathing mistakes</h3>
+<p data-i18n="t050">And how beginners can fix them.</p>
+<a data-i18n="t048" href="https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true" data-product="beginner">From Book 1 →</a>
+</article>
+<article class="vid">
+<video controls="" playsinline="" poster="video-buzzing.jpg" preload="none" src="video-buzzing.mp4"></video>
+<h3 data-i18n="t051">Mouthpiece buzzing</h3>
+<p data-i18n="t052">The 20-second warm-up before you play.</p>
+<a data-i18n="t053" href="https://liortrumpetacademy.gumroad.com/l/imvka?wanted=true" data-product="free-legato">Free warm-up →</a>
+</article>
+<article class="vid">
+<video controls="" playsinline="" poster="video-triple.jpg" preload="none" src="video-triple.mp4"></video>
+<h3 data-i18n="t054">Triple tonguing</h3>
+<p data-i18n="t055">Ta-Ta-Ka for fast triplets.</p>
+<a data-i18n="t056" href="https://liortrumpetacademy.gumroad.com/l/hpwgdu?wanted=true" data-product="advanced-plus">From Book 3 →</a>
+</article>
+<article class="vid">
+<video controls="" playsinline="" poster="video-duets.jpg" preload="none" src="video-duets.mp4"></video>
+<h3 data-i18n="t057">Advanced Trumpet Duets</h3>
+<p data-i18n="t058">21 original duets in 21 styles.</p>
+<a data-i18n="t059" href="https://liortrumpetacademy.gumroad.com/l/pwbipz" data-product="duets">Get the duets →</a>
+</article>
+<article class="vid">
+<video controls="" playsinline="" poster="video-christmas.jpg" preload="none" src="video-christmas.mp4"></video>
+<h3 data-i18n="t060">Christmas Duets</h3>
+<p data-i18n="t061">8 carols to play together.</p>
+<a data-i18n="t062" href="https://liortrumpetacademy.gumroad.com/l/ifcugz" data-product="christmas">Get the carols →</a>
+</article>
+<article class="vid">
+<video controls="" playsinline="" poster="video-carols.jpg" preload="none" src="video-carols%20(1).mp4"></video>
+<h3 data-i18n="t063">One carol, $2.99</h3>
+<p data-i18n="t064">Each Christmas duet on its own.</p>
+<a data-i18n="t065" href="#christmas">Pick a carol →</a>
+</article>
+</div></div>
+<p class="swipe" data-i18n="t066">Swipe for more videos</p>
+<div class="more-vids"><a class="btn ghost" data-i18n="t067" href="https://www.youtube.com/@liortrumpetacademy/shorts" id="yt-more">More videos on YouTube →</a></div>
+</div>
 </section>
-
-<section id="duets" class="duets">
-  <div class="wrap free">
-    <img src="duets.jpg" alt="Cover of Advanced Trumpet Duets" width="480" height="621">
-    <div>
-      <span class="tag">New book</span>
-      <h2>Advanced Trumpet Duets</h2>
-      <p>21 original duets in 21 styles for two trumpets in B&#9837;. Both parts share the melody, with counterpoint, canon, repeats, D.C., D.S. and Coda. Advanced and Advanced Plus levels. A 40-page PDF.</p>
-      <ul class="styles"><li>Viennese waltz and Alpine L&auml;ndler</li><li>Tango and Spanish paso doble</li><li>Klezmer freylekh and nigun</li><li>Balkan kolo and s&acirc;rba</li><li>Big band swing and blues</li><li>Italian tarantella and Irish jig</li><li>Bossa nova and ballad</li><li>Canon and concert finale</li></ul>
-      <div class="price">$19</div>
-      <div class="row">
-        <a class="btn" data-buy="duets" data-goatcounter-click="buy-duets" href="https://liortrumpetacademy.gumroad.com/l/pwbipz?wanted=true">Buy now</a>
-        <button class="btn ghost" type="button" data-look="du">Look inside</button>
-      </div>
-    </div>
-  </div>
+<section class="duets" id="duets">
+<div class="wrap free">
+<img alt="Cover of Advanced Trumpet Duets" height="621" src="duets.jpg" width="480" data-product-img="duets"/>
+<div>
+<span class="tag" data-i18n="t068">New book</span>
+<h2 data-i18n="t057">Advanced Trumpet Duets</h2>
+<p data-i18n="t069">21 original duets in 21 styles for two trumpets in B♭. Both parts share the melody, with counterpoint, canon, repeats, D.C., D.S. and Coda. Advanced and Advanced Plus levels. A 40-page PDF.</p>
+<ul class="styles"><li data-i18n="t070">Viennese waltz and Alpine Ländler</li><li data-i18n="t071">Tango and Spanish paso doble</li><li data-i18n="t072">Klezmer freylekh and nigun</li><li data-i18n="t073">Balkan kolo and sârba</li><li data-i18n="t074">Big band swing and blues</li><li data-i18n="t075">Italian tarantella and Irish jig</li><li data-i18n="t076">Bossa nova and ballad</li><li data-i18n="t077">Canon and concert finale</li></ul>
+<div class="price">$19</div>
+<div class="row">
+<a class="btn" data-buy="duets" data-goatcounter-click="buy-duets" data-i18n="t012" href="https://liortrumpetacademy.gumroad.com/l/pwbipz?wanted=true" data-product="duets" data-note="1">Buy now</a>
+<button class="btn ghost" data-i18n="t013" data-look="du" type="button">Look inside</button>
+</div>
+</div>
+</div>
 </section>
-
-<section id="bends" class="bp">
-  <div class="wrap free">
-    <img src="bends-pedals.jpg" alt="Cover of Lip Bends and Pedal Tones" width="480" height="621">
-    <div>
-      <span class="tag">New book</span>
-      <h2>Lip Bends &amp; Pedal Tones</h2>
-      <p>Advanced studies for sound, air and embouchure. Pedal tones step by step, lip bends in every register, always combined with slurs, and three original studies. Advanced and Advanced Plus levels. A 45-page PDF.</p>
-      <ul class="styles"><li>Pedal tones from F down to the pedal F#</li><li>Half-step and whole-step bends</li><li>Bends followed by the real note</li><li>Trumpet and mouthpiece work</li><li>Range from the pedal tones to high C</li><li>Three original studies</li><li>Breathing and warm-down</li><li>Practice plans: 15, 30 and 45 minutes</li></ul>
-      <div class="price">$17</div>
-      <div class="row">
-        <a class="btn" data-buy="bends" data-goatcounter-click="buy-bends" href="https://liortrumpetacademy.gumroad.com/l/rtwqyjf?wanted=true">Buy now</a>
-        <button class="btn ghost" type="button" data-look="bp">Look inside</button>
-      </div>
-    </div>
-  </div>
+<section class="bp" id="bends">
+<div class="wrap free">
+<img alt="Cover of Lip Bends and Pedal Tones" height="621" src="bends-pedals.jpg" width="480" data-product-img="bends"/>
+<div>
+<span class="tag" data-i18n="t068">New book</span>
+<h2 data-i18n="t078">Lip Bends &amp; Pedal Tones</h2>
+<p data-i18n="t079">Advanced studies for sound, air and embouchure. Pedal tones step by step, lip bends in every register, always combined with slurs, and three original studies. Advanced and Advanced Plus levels. A 45-page PDF.</p>
+<ul class="styles"><li data-i18n="t080">Pedal tones from F down to the pedal F#</li><li data-i18n="t081">Half-step and whole-step bends</li><li data-i18n="t082">Bends followed by the real note</li><li data-i18n="t083">Trumpet and mouthpiece work</li><li data-i18n="t084">Range from the pedal tones to high C</li><li data-i18n="t085">Three original studies</li><li data-i18n="t086">Breathing and warm-down</li><li data-i18n="t087">Practice plans: 15, 30 and 45 minutes</li></ul>
+<div class="price">$17</div>
+<div class="row">
+<a class="btn" data-buy="bends" data-goatcounter-click="buy-bends" data-i18n="t012" href="https://liortrumpetacademy.gumroad.com/l/rtwqyjf?wanted=true" data-product="bends" data-note="1">Buy now</a>
+<button class="btn ghost" data-i18n="t013" data-look="bp" type="button">Look inside</button>
+</div>
+</div>
+</div>
 </section>
-
-<section id="christmas" class="xmas">
-  <div class="wrap free">
-    <img src="christmas.jpg" alt="Cover of Christmas Duets for Trumpet" width="480" height="621">
-    <div>
-      <span class="tag">New for the holidays</span>
-      <h2>Christmas Duets for Trumpet</h2>
-      <p>8 well-loved carols as duets: the student plays the melody, the teacher, a parent, or a friend plays the second part. Easy to intermediate, with bar lines aligned in both parts. An 11-page PDF.</p>
-      <ul class="songs"><li>Jingle Bells</li><li>Deck the Halls</li><li>Good King Wenceslas</li><li>O Christmas Tree</li><li>Joy to the World</li><li>O Come, All Ye Faithful</li><li>The First Noel</li><li>Silent Night</li></ul>
-      <div class="price">$9</div>
-      <div class="row">
-        <a class="btn" data-buy="christmas" data-goatcounter-click="buy-christmas" href="https://liortrumpetacademy.gumroad.com/l/ifcugz?wanted=true">Buy now</a>
-        <button class="btn ghost" type="button" data-look="xm">Look inside</button>
-      </div>
-    </div>
-  </div>
-  <div class="wrap xsingles">
-    <h3 class="xh">Or get a single carol</h3>
-    <p>Each duet on its own: one page, PDF, $2.99. The full book with all eight is the better deal.</p>
-    <div class="hrow"><button class="rbtn l" aria-label="Scroll left">‹</button><button class="rbtn r" aria-label="Scroll right">›</button>
-    <div class="xgrid">
-      <div class="xd">
-        <img src="xd-jingle-bells.jpg" alt="Jingle Bells trumpet duet" width="300" height="300" loading="lazy">
-        <h3>Jingle Bells</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-jingle-bells" href="https://liortrumpetacademy.gumroad.com/l/ljnzlw?wanted=true">Buy</a>
-      </div>
-      <div class="xd">
-        <img src="xd-deck-the-halls.jpg" alt="Deck the Halls trumpet duet" width="300" height="300" loading="lazy">
-        <h3>Deck the Halls</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-deck-the-halls" href="https://liortrumpetacademy.gumroad.com/l/suzprc?wanted=true">Buy</a>
-      </div>
-      <div class="xd">
-        <img src="xd-good-king-wenceslas.jpg" alt="Good King Wenceslas trumpet duet" width="300" height="300" loading="lazy">
-        <h3>Good King Wenceslas</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-good-king-wenceslas" href="https://liortrumpetacademy.gumroad.com/l/dynlo?wanted=true">Buy</a>
-      </div>
-      <div class="xd">
-        <img src="xd-o-christmas-tree.jpg" alt="O Christmas Tree trumpet duet" width="300" height="300" loading="lazy">
-        <h3>O Christmas Tree</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-o-christmas-tree" href="https://liortrumpetacademy.gumroad.com/l/fwrjgg?wanted=true">Buy</a>
-      </div>
-      <div class="xd">
-        <img src="xd-joy-to-the-world.jpg" alt="Joy to the World trumpet duet" width="300" height="300" loading="lazy">
-        <h3>Joy to the World</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-joy-to-the-world" href="https://liortrumpetacademy.gumroad.com/l/tlqkls?wanted=true">Buy</a>
-      </div>
-      <div class="xd">
-        <img src="xd-o-come-all-ye-faithful.jpg" alt="O Come, All Ye Faithful trumpet duet" width="300" height="300" loading="lazy">
-        <h3>O Come, All Ye Faithful</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-o-come-all-ye-faithful" href="https://liortrumpetacademy.gumroad.com/l/twvtps?wanted=true">Buy</a>
-      </div>
-      <div class="xd">
-        <img src="xd-the-first-noel.jpg" alt="The First Noel trumpet duet" width="300" height="300" loading="lazy">
-        <h3>The First Noel</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-the-first-noel" href="https://liortrumpetacademy.gumroad.com/l/yxhzsg?wanted=true">Buy</a>
-      </div>
-      <div class="xd">
-        <img src="xd-silent-night.jpg" alt="Silent Night trumpet duet" width="300" height="300" loading="lazy">
-        <h3>Silent Night</h3>
-        <div class="xp">$2.99</div>
-        <a class="btn" data-goatcounter-click="buy-xd-silent-night" href="https://liortrumpetacademy.gumroad.com/l/uromhi?wanted=true">Buy</a>
-      </div>
-    </div></div>
-    <p class="swipe">Swipe to see all eight</p>
-  </div>
+<section class="xmas" id="christmas">
+<div class="wrap free">
+<img alt="Cover of Christmas Duets for Trumpet" height="621" src="christmas.jpg" width="480" data-product-img="christmas"/>
+<div>
+<span class="tag" data-i18n="t088">New for the holidays</span>
+<h2 data-i18n="t089">Christmas Duets for Trumpet</h2>
+<p data-i18n="t090">8 well-loved carols as duets: the student plays the melody, the teacher, a parent, or a friend plays the second part. Easy to intermediate, with bar lines aligned in both parts. An 11-page PDF.</p>
+<ul class="songs"><li>Jingle Bells</li><li>Deck the Halls</li><li>Good King Wenceslas</li><li>O Christmas Tree</li><li>Joy to the World</li><li>O Come, All Ye Faithful</li><li>The First Noel</li><li>Silent Night</li></ul>
+<div class="price">$9</div>
+<div class="row">
+<a class="btn" data-buy="christmas" data-goatcounter-click="buy-christmas" data-i18n="t012" href="https://liortrumpetacademy.gumroad.com/l/ifcugz?wanted=true" data-product="christmas" data-note="1">Buy now</a>
+<button class="btn ghost" data-i18n="t013" data-look="xm" type="button">Look inside</button>
+</div>
+</div>
+</div>
+<div class="wrap xsingles">
+<h3 class="xh" data-i18n="t091">Or get a single carol</h3>
+<p data-i18n="t092">Each duet on its own: one page, PDF, $2.99. The full book with all eight is the better deal.</p>
+<div class="hrow"><button aria-label="Scroll left" class="rbtn l">‹</button><button aria-label="Scroll right" class="rbtn r">›</button>
+<div class="xgrid">
+<div class="xd">
+<img alt="Jingle Bells trumpet duet" height="300" loading="lazy" src="xd-jingle-bells.jpg" width="300" data-product-img="carol-jingle-bells"/>
+<h3>Jingle Bells</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-jingle-bells" href="https://liortrumpetacademy.gumroad.com/l/ljnzlw?wanted=true" data-product="carol-jingle-bells">Buy</a>
+</div>
+<div class="xd">
+<img alt="Deck the Halls trumpet duet" height="300" loading="lazy" src="xd-deck-the-halls.jpg" width="300" data-product-img="carol-deck-the-halls"/>
+<h3>Deck the Halls</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-deck-the-halls" href="https://liortrumpetacademy.gumroad.com/l/suzprc?wanted=true" data-product="carol-deck-the-halls">Buy</a>
+</div>
+<div class="xd">
+<img alt="Good King Wenceslas trumpet duet" height="300" loading="lazy" src="xd-good-king-wenceslas.jpg" width="300" data-product-img="carol-good-king"/>
+<h3>Good King Wenceslas</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-good-king-wenceslas" href="https://liortrumpetacademy.gumroad.com/l/dynlo?wanted=true" data-product="carol-good-king">Buy</a>
+</div>
+<div class="xd">
+<img alt="O Christmas Tree trumpet duet" height="300" loading="lazy" src="xd-o-christmas-tree.jpg" width="300" data-product-img="carol-christmas-tree"/>
+<h3>O Christmas Tree</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-o-christmas-tree" href="https://liortrumpetacademy.gumroad.com/l/fwrjgg?wanted=true" data-product="carol-christmas-tree">Buy</a>
+</div>
+<div class="xd">
+<img alt="Joy to the World trumpet duet" height="300" loading="lazy" src="xd-joy-to-the-world.jpg" width="300" data-product-img="carol-joy-to-the-world"/>
+<h3>Joy to the World</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-joy-to-the-world" href="https://liortrumpetacademy.gumroad.com/l/tlqkls?wanted=true" data-product="carol-joy-to-the-world">Buy</a>
+</div>
+<div class="xd">
+<img alt="O Come, All Ye Faithful trumpet duet" height="300" loading="lazy" src="xd-o-come-all-ye-faithful.jpg" width="300" data-product-img="carol-o-come"/>
+<h3>O Come, All Ye Faithful</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-o-come-all-ye-faithful" href="https://liortrumpetacademy.gumroad.com/l/twvtps?wanted=true" data-product="carol-o-come">Buy</a>
+</div>
+<div class="xd">
+<img alt="The First Noel trumpet duet" height="300" loading="lazy" src="xd-the-first-noel.jpg" width="300" data-product-img="carol-first-noel"/>
+<h3>The First Noel</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-the-first-noel" href="https://liortrumpetacademy.gumroad.com/l/yxhzsg?wanted=true" data-product="carol-first-noel">Buy</a>
+</div>
+<div class="xd">
+<img alt="Silent Night trumpet duet" height="300" loading="lazy" src="xd-silent-night.jpg" width="300" data-product-img="carol-silent-night"/>
+<h3>Silent Night</h3>
+<div class="xp">$2.99</div>
+<a class="btn" data-goatcounter-click="buy-xd-silent-night" href="https://liortrumpetacademy.gumroad.com/l/uromhi?wanted=true" data-product="carol-silent-night">Buy</a>
+</div>
+</div></div>
+<p class="swipe" data-i18n="t093">Swipe to see all eight</p>
+</div>
 </section>
-
-<section id="free" class="lead">
-  <div class="wrap">
-    <span class="tag">Free</span>
-    <h2>Free warm-ups</h2>
-    <p>Two free PDF warm-ups. Pick the one that fits your level.</p>
-    <div class="free2">
-      <div class="fw">
-        <img src="warmup%20(1).jpg" alt="Cover of the Free 5-Minute Legato Warm-Up" width="480" height="621" loading="lazy">
-        <h3>5-Minute Legato Warm-Up</h3>
-        <p>Five easy minutes a day. Mouthpiece buzzing, long tones, legato slurs and legato scales in all 12 keys. 7 pages.</p>
-        <a class="btn" data-goatcounter-click="free-legato" href="https://liortrumpetacademy.gumroad.com/l/imvka?wanted=true">Get it free</a>
-      </div>
-      <div class="fw">
-        <img src="warmup-advanced.jpg" alt="Cover of the Daily Warm-Up for Advanced Trumpet" width="480" height="621" loading="lazy">
-        <h3>Daily Warm-Up for Advanced Trumpet</h3>
-        <p>15 minutes for Advanced and Advanced Plus players. Mouthpiece, pedal tones, bends, slurs, soft tonguing and fingers. 14 pages.</p>
-        <a class="btn" data-goatcounter-click="free-advanced" href="https://liortrumpetacademy.gumroad.com/l/kwqlip?wanted=true">Get it free</a>
-      </div>
-    </div>
-  </div>
+<section class="lead" id="free">
+<div class="wrap">
+<span class="tag" data-i18n="t094">Free</span>
+<h2 data-i18n="t005">Free warm-ups</h2>
+<p data-i18n="t095">Two free PDF warm-ups. Pick the one that fits your level.</p>
+<div class="free2">
+<div class="fw">
+<img alt="Cover of the Free 5-Minute Legato Warm-Up" height="621" loading="lazy" src="warmup%20(1).jpg" width="480" data-product-img="free-legato"/>
+<h3 data-i18n="t096">5-Minute Legato Warm-Up</h3>
+<p data-i18n="t097">Five easy minutes a day. Mouthpiece buzzing, long tones, legato slurs and legato scales in all 12 keys. 7 pages.</p>
+<a class="btn" data-goatcounter-click="free-legato" data-i18n="t098" href="https://liortrumpetacademy.gumroad.com/l/imvka?wanted=true" data-product="free-legato" data-note="1">Get it free</a>
+</div>
+<div class="fw">
+<img alt="Cover of the Daily Warm-Up for Advanced Trumpet" height="621" loading="lazy" src="warmup-advanced.jpg" width="480" data-product-img="free-advanced"/>
+<h3 data-i18n="t099">Daily Warm-Up for Advanced Trumpet</h3>
+<p data-i18n="t100">15 minutes for Advanced and Advanced Plus players. Mouthpiece, pedal tones, bends, slurs, soft tonguing and fingers. 14 pages.</p>
+<a class="btn" data-goatcounter-click="free-advanced" data-i18n="t098" href="https://liortrumpetacademy.gumroad.com/l/kwqlip?wanted=true" data-product="free-advanced" data-note="1">Get it free</a>
+</div>
+</div>
+</div>
 </section>
-
 <section id="lessons">
-  <div class="wrap">
-    <h2>Lessons</h2>
-    <p>Every lesson is matched to your level and your goal. Lessons take place online.</p>
-    <p><strong>Single lessons:</strong> <a href="https://cal.com/li-ul-gjrzyw/30-minutes-lesson">30 minutes $40</a>, <a href="https://cal.com/li-ul-gjrzyw/45-minutes-lesson">45 minutes $45</a>, <a href="https://cal.com/li-ul-gjrzyw/60-minutes-lesson">60 minutes $55</a>.</p>
-    <div class="grid">
-      <article class="pkg">
-        <h3>Trial lesson</h3>
-        <div class="price">Free</div>
-        <ul><li>30 minutes, one on one</li><li>Level check and a plan built for you</li><li>No commitment to continue</li></ul>
-        <a class="btn" href="https://cal.com/li-ul-gjrzyw/30-minutes-trial-lesson">Book a time</a>
-      </article>
-      <article class="pkg best">
-        <span class="tag">Most popular</span>
-        <h3>Monthly plan</h3>
-        <div class="price">from $150 <small>per month</small></div>
-        <ul><li>4 lessons a month: 30 minutes $150, 45 minutes $170, or 60 minutes $200</li><li>Save compared with single lessons</li><li>A weekly practice plan</li><li>Steady progress with a fixed weekly time</li></ul>
-        <a class="btn" href="https://cal.com/li-ul-gjrzyw">Join now</a>
-      </article>
-      <article class="pkg">
-        <h3>Audition prep</h3>
-        <div class="price">$160</div>
-        <ul><li>3 focused lessons of 60 minutes</li><li>For music school, brass band, and exam auditions</li><li>Work on your audition pieces</li><li>A full mock audition</li></ul>
-        <a class="btn" href="https://cal.com/li-ul-gjrzyw/60-minutes-lesson">Book prep</a>
-      </article>
-    </div>
-  </div>
+<div class="wrap">
+<h2 data-i18n="t006">Lessons</h2>
+<p data-i18n="t101">Every lesson is matched to your level and your goal. Lessons take place online.</p>
+<p data-i18n="t102"><strong>Single lessons:</strong> <a href="https://cal.com/li-ul-gjrzyw/30-minutes-lesson">30 minutes $40</a>, <a href="https://cal.com/li-ul-gjrzyw/45-minutes-lesson">45 minutes $45</a>, <a href="https://cal.com/li-ul-gjrzyw/60-minutes-lesson">60 minutes $55</a>.</p>
+<div class="grid">
+<article class="pkg">
+<h3 data-i18n="t103">Trial lesson</h3>
+<div class="price" data-i18n="t094">Free</div>
+<ul><li data-i18n="t104">30 minutes, one on one</li><li data-i18n="t105">Level check and a plan built for you</li><li data-i18n="t106">No commitment to continue</li></ul>
+<a class="btn" data-i18n="t107" href="https://cal.com/li-ul-gjrzyw/30-minutes-trial-lesson">Book a time</a>
+</article>
+<article class="pkg best">
+<span class="tag" data-i18n="t108">Most popular</span>
+<h3 data-i18n="t109">Monthly plan</h3>
+<div class="price" data-i18n="t110">from $150 <small>per month</small></div>
+<ul><li data-i18n="t111">4 lessons a month: 30 minutes $150, 45 minutes $170, or 60 minutes $200</li><li data-i18n="t112">Save compared with single lessons</li><li data-i18n="t113">A weekly practice plan</li><li data-i18n="t114">Steady progress with a fixed weekly time</li></ul>
+<a class="btn" data-i18n="t115" href="https://cal.com/li-ul-gjrzyw">Join now</a>
+</article>
+<article class="pkg">
+<h3 data-i18n="t116">Audition prep</h3>
+<div class="price">$160</div>
+<ul><li data-i18n="t117">3 focused lessons of 60 minutes</li><li data-i18n="t118">For music school, brass band, and exam auditions</li><li data-i18n="t119">Work on your audition pieces</li><li data-i18n="t120">A full mock audition</li></ul>
+<a class="btn" data-i18n="t121" href="https://cal.com/li-ul-gjrzyw/60-minutes-lesson">Book prep</a>
+</article>
+</div>
+</div>
 </section>
-
-<section id="how" class="shop">
-  <div class="wrap">
-    <h2>How lessons work</h2>
-    <ol class="steps">
-      <li><h3>Book a trial lesson</h3><p>Pick a time that works in the calendar.</p></li>
-      <li><h3>Meet on Google Meet or Zoom</h3><p>We play, talk about your goals, and shape a plan.</p></li>
-      <li><h3>Practice with materials</h3><p>You get exercises and a practice plan to use at home.</p></li>
-      <li><h3>Improve week by week</h3><p>Weekly lessons with feedback in between.</p></li>
-    </ol>
-  </div>
+<section class="shop" id="how">
+<div class="wrap">
+<h2 data-i18n="t122">How lessons work</h2>
+<ol class="steps">
+<li><h3 data-i18n="t123">Book a trial lesson</h3><p data-i18n="t124">Pick a time that works in the calendar.</p></li>
+<li><h3 data-i18n="t125">Meet on Google Meet or Zoom</h3><p data-i18n="t126">We play, talk about your goals, and shape a plan.</p></li>
+<li><h3 data-i18n="t127">Practice with materials</h3><p data-i18n="t128">You get exercises and a practice plan to use at home.</p></li>
+<li><h3 data-i18n="t129">Improve week by week</h3><p data-i18n="t130">Weekly lessons with feedback in between.</p></li>
+</ol>
+</div>
 </section>
-
 <section id="about">
-  <div class="wrap">
-    <h2>About Lior</h2>
-    <p>I have more than 25 years of professional teaching experience in music education, instrumental instruction, musical direction, and brass ensemble conducting. In Germany and Austria I have worked with students and musicians of different ages, abilities, and musical backgrounds.</p>
-    <p>I have taught at:</p>
-    <ul><li>Hamburg Academy for Music and Culture, Germany</li><li>Music School Eschborn, Frankfurt, Germany</li><li>Music School Flensburg, Germany</li><li>Music School Vorarlberg, Austria</li></ul>
-    <p>I have also served as musical director and conductor of brass ensembles in Germany and Austria. I hold a Diploma in Music and a formal Teaching Certificate.</p>
-    <p>I believe every student can grow and succeed with the right guidance, encouragement, and inspiration. My lessons focus on technique, tone, breath control, articulation, musical expression, and ensemble skills, in a positive environment where students build confidence, discipline, creativity, and a genuine love of music.</p>
-  </div>
+<div class="wrap">
+<h2 data-i18n="t131">About Lior</h2>
+<p data-i18n="t132">I have more than 25 years of professional teaching experience in music education, instrumental instruction, musical direction, and brass ensemble conducting. In Germany and Austria I have worked with students and musicians of different ages, abilities, and musical backgrounds.</p>
+<p data-i18n="t133">I have taught at:</p>
+<ul><li data-i18n="t134">Hamburg Academy for Music and Culture, Germany</li><li data-i18n="t135">Music School Eschborn, Frankfurt, Germany</li><li data-i18n="t136">Music School Flensburg, Germany</li><li data-i18n="t137">Music School Vorarlberg, Austria</li></ul>
+<p data-i18n="t138">I have also served as musical director and conductor of brass ensembles in Germany and Austria. I hold a Diploma in Music and a formal Teaching Certificate.</p>
+<p data-i18n="t139">I believe every student can grow and succeed with the right guidance, encouragement, and inspiration. My lessons focus on technique, tone, breath control, articulation, musical expression, and ensemble skills, in a positive environment where students build confidence, discipline, creativity, and a genuine love of music.</p>
+</div>
 </section>
-
-<section id="faq" class="shop">
-  <div class="wrap">
-    <h2>Frequently asked questions</h2>
-    <details><summary>Which book should I start with?</summary><p>Book 1 is for players in their first years. Book 2 is for players who read well and play across the middle register. Book 3, Advanced Plus, is for strong players working on range, two-octave scales, and fast tonguing. Try the three questions in "Which book is for me?", or book a free trial lesson and we will choose together.</p></details>
-    <details><summary>How do I get the digital files?</summary><p>You receive a PDF download link by email right after payment through Gumroad.</p></details>
-    <details><summary>Can I print the books?</summary><p>Yes. The books are PDFs made for printing on A4 or Letter paper, for your own practice.</p></details>
-    <details><summary>I’m a complete beginner. Is this for me?</summary><p>Yes. Start with Book 1, or book the free trial lesson: we see where you are and build a plan from the start.</p></details>
-    <details><summary>Do I need my own trumpet?</summary><p>Yes, for practice between lessons. If you don’t have one yet, I’m happy to advise on buying or renting.</p></details>
-    <details><summary>Can I cancel or reschedule a lesson?</summary><p>You can reschedule up to 24 hours before the lesson.</p></details>
-    <details><summary>What kinds of auditions can you help with?</summary><p>Entrance auditions for music schools and schools with a music program, auditions for brass bands and for school and youth ensembles, and specific playing tests or exams. We choose the right pieces together.</p></details>
-    <details><summary>What happens in audition prep?</summary><p>You get three 60-minute lessons. We work on your audition pieces and any required scales or sight-reading, fix weak spots, and finish with a full mock audition.</p></details>
-    <details><summary>How far ahead should I start?</summary><p>Ideally 4 to 8 weeks before the audition, but even a short plan helps.</p></details>
-    <details><summary>What should I bring to the first lesson?</summary><p>Your trumpet, the audition requirements, and the music you want to work on.</p></details>
-  </div>
+<section class="shop" id="faq">
+<div class="wrap">
+<h2 data-i18n="t140">Frequently asked questions</h2>
+<details><summary data-i18n="t141">Which book should I start with?</summary><p data-i18n="t142">Book 1 is for players in their first years. Book 2 is for players who read well and play across the middle register. Book 3, Advanced Plus, is for strong players working on range, two-octave scales, and fast tonguing. Try the three questions in "Which book is for me?", or book a free trial lesson and we will choose together.</p></details>
+<details><summary data-i18n="t143">How do I get the digital files?</summary><p data-i18n="t144">You receive a PDF download link by email right after payment through Gumroad.</p></details>
+<details><summary data-i18n="t145">Can I print the books?</summary><p data-i18n="t146">Yes. The books are PDFs made for printing on A4 or Letter paper, for your own practice.</p></details>
+<details><summary data-i18n="t147">I’m a complete beginner. Is this for me?</summary><p data-i18n="t148">Yes. Start with Book 1, or book the free trial lesson: we see where you are and build a plan from the start.</p></details>
+<details><summary data-i18n="t149">Do I need my own trumpet?</summary><p data-i18n="t150">Yes, for practice between lessons. If you don’t have one yet, I’m happy to advise on buying or renting.</p></details>
+<details><summary data-i18n="t151">Can I cancel or reschedule a lesson?</summary><p data-i18n="t152">You can reschedule up to 24 hours before the lesson.</p></details>
+<details><summary data-i18n="t153">What kinds of auditions can you help with?</summary><p data-i18n="t154">Entrance auditions for music schools and schools with a music program, auditions for brass bands and for school and youth ensembles, and specific playing tests or exams. We choose the right pieces together.</p></details>
+<details><summary data-i18n="t155">What happens in audition prep?</summary><p data-i18n="t156">You get three 60-minute lessons. We work on your audition pieces and any required scales or sight-reading, fix weak spots, and finish with a full mock audition.</p></details>
+<details><summary data-i18n="t157">How far ahead should I start?</summary><p data-i18n="t158">Ideally 4 to 8 weeks before the audition, but even a short plan helps.</p></details>
+<details><summary data-i18n="t159">What should I bring to the first lesson?</summary><p data-i18n="t160">Your trumpet, the audition requirements, and the music you want to work on.</p></details>
+</div>
 </section>
 </main>
-
-<footer><div class="wrap">© 2026 Lior Trumpet Academy · Trumpet lessons and method books</div></footer>
-
-<dialog class="look" id="look" aria-labelledby="look-title">
-  <div class="look-head"><h3 id="look-title">Look inside</h3><button class="look-close" type="button" aria-label="Close">×</button></div>
-  <div class="look-pages" id="look-pages"></div>
-  <div class="look-foot"><span>Sample pages from the PDF.</span><a class="btn" id="look-buy" href="#">Buy now</a></div>
+<footer><div class="wrap" data-i18n="t162">© 2026 Lior Trumpet Academy · Trumpet lessons and method books</div></footer>
+<dialog aria-labelledby="look-title" class="look" id="look">
+<div class="look-head"><h3 id="look-title">Look inside</h3><button aria-label="Close" class="look-close" type="button">×</button></div>
+<div class="look-pages" id="look-pages"></div>
+<div class="look-foot"><span data-i18n="t161">Sample pages from the PDF.</span><a class="btn" data-i18n="t012" href="#" id="look-buy">Buy now</a></div>
 </dialog>
-
+<script src="products.js"></script>
+<script src="i18n-en.js"></script>
+<script src="lang.js"></script>
 <script>
 (function(){
+  var T = function(k, v){ return window.LTA ? LTA.t(k, v) : k; }, B = window.LTA_BASE || '';
   var BOOKS = {
-    b1: {title:'Book 1: Beginner', price:'$12', img:'beginner%20(1).jpg', buy:'https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true', pages:3,
-         text:'Breath, long tones, first slurs, notes from low G up to G, scales, tonguing, rhythm, and duets. The right start for your first years.'},
-    b2: {title:'Book 2: Advanced', price:'$14', img:'advanced%20(1).jpg', buy:'https://liortrumpetacademy.gumroad.com/l/qpacur?wanted=true', pages:3,
-         text:'Flexibility on every fingering, pedal tones, lip bends, major and minor scales, and double tonguing. For players who read well and want to grow.'},
-    b3: {title:'Book 3: Advanced Plus', price:'$18', img:'advanced-plus%20(1).jpg', buy:'https://liortrumpetacademy.gumroad.com/l/hpwgdu?wanted=true', pages:3,
-         text:'Wide slurs, two-octave scales, double and triple tonguing, mixed meter, and concert studies. For strong players working on range and speed.'},
-    du: {title:'Advanced Trumpet Duets', price:'$19', img:'duets.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/pwbipz?wanted=true', pages:3, text:''},
-    bp: {title:'Lip Bends & Pedal Tones', price:'$17', img:'bends-pedals.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/rtwqyjf?wanted=true', pages:3, text:''},
-    xm: {title:'Christmas Duets for Trumpet', price:'$9', img:'christmas.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/ifcugz?wanted=true', pages:2, text:''}
+    b1: {p:'beginner', t:'j_b1t', x:'j_b1x', price:'$12', img:'beginner%20(1).jpg', buy:'https://liortrumpetacademy.gumroad.com/l/yvddcw?wanted=true', pages:3},
+    b2: {p:'advanced', t:'j_b2t', x:'j_b2x', price:'$14', img:'advanced%20(1).jpg', buy:'https://liortrumpetacademy.gumroad.com/l/qpacur?wanted=true', pages:3},
+    b3: {p:'advanced-plus', t:'j_b3t', x:'j_b3x', price:'$18', img:'advanced-plus%20(1).jpg', buy:'https://liortrumpetacademy.gumroad.com/l/hpwgdu?wanted=true', pages:3},
+    du: {p:'duets', t:'j_dut', x:'', price:'$19', img:'duets.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/pwbipz?wanted=true', pages:3},
+    bp: {p:'bends', t:'j_bpt', x:'', price:'$17', img:'bends-pedals.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/rtwqyjf?wanted=true', pages:3},
+    xm: {p:'christmas', t:'j_xmt', x:'', price:'$9', img:'christmas.jpg', buy:'https://liortrumpetacademy.gumroad.com/l/ifcugz?wanted=true', pages:2}
   };
-  var dlg = document.getElementById('look'), pages = document.getElementById('look-pages');
+  function info(k){
+    var b = BOOKS[k], e = window.LTA ? LTA.edition(b.p) : null;
+    return { title: (e && e.title) || T(b.t), text: b.x ? T(b.x) : '', price: (e && e.price) || b.price,
+             buy: (e && e.url) || b.buy, img: (e && e.cover) || (B + b.img), previews: e && e.previews };
+  }
+  var dlg = document.getElementById('look'), pages = document.getElementById('look-pages'), openK = null;
+  function fillLook(k){
+    var b = BOOKS[k], i = info(k);
+    document.getElementById('look-title').textContent = T('j_look') + i.title;
+    document.getElementById('look-buy').href = i.buy;
+    document.getElementById('look-buy').textContent = T('j_buyp', {price: i.price});
+    pages.innerHTML = '';
+    var srcs = i.previews || [];
+    if (!srcs.length) for (var n = 1; n <= b.pages; n++) srcs.push(B + 'look-' + k + '-' + n + (/^b[123]$/.test(k) ? '%20(2)' : '%20(1)') + '.jpg');
+    srcs.forEach(function(src, n){
+      var im = document.createElement('img'); im.src = src; im.alt = T('j_sample', {title: i.title, n: n + 1}); im.loading = 'lazy';
+      pages.appendChild(im);
+    });
+  }
   document.querySelectorAll('[data-look]').forEach(function(btn){
     btn.addEventListener('click', function(){
-      var k = btn.getAttribute('data-look'), b = BOOKS[k];
-      document.getElementById('look-title').textContent = 'Look inside: ' + b.title;
-      document.getElementById('look-buy').href = b.buy;
-      document.getElementById('look-buy').textContent = 'Buy now, ' + b.price;
-      pages.innerHTML = '';
-      for (var i = 1; i <= b.pages; i++) {
-        var im = document.createElement('img');
-        im.src = 'look-' + k + '-' + i + (/^b[123]$/.test(k) ? '%20(2)' : '%20(1)') + '.jpg'; im.alt = b.title + ', sample page ' + i; im.loading = 'lazy';
-        pages.appendChild(im);
-      }
+      openK = btn.getAttribute('data-look'); fillLook(openK);
       if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     });
   });
@@ -595,29 +642,23 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
   dlg.querySelector('.look-close').addEventListener('click', closeDlg);
   dlg.addEventListener('click', function(e){ if (e.target === dlg) closeDlg(); });
 
-  var GOALS = {
-    sound: {label:'Sound and breathing', b1:'Breath, mouthpiece buzzing, and long tones', b2:'Long tones and pedal tones from F down to pedal C', b3:'Chromatic long tones and a full chapter of pedal tones'},
-    flex:  {label:'Flexibility', b1:'Your first lip slurs', b2:'Lip slurs on every fingering and lip bends', b3:'Wide slurs and extended bends'},
-    tech:  {label:'Technique and scales', b1:'First scales and arpeggios', b2:'Major and minor scales in all common keys', b3:'Two-octave scales'},
-    speed: {label:'Speed and tonguing', b1:'Tonguing basics with clear rhythm', b2:'Double tonguing', b3:'Double and triple tonguing'},
-    range: {label:'Range', b1:'Your first notes, from low G up to G', b2:'Flexibility and pedal tones that build range', b3:'Two-octave scales and wide slurs across the range'},
-    read:  {label:'Rhythm and reading', b1:'Rhythm exercises, melodies, and duets', b2:'Three musical studies', b3:'Mixed meter and three concert studies'}
-  };
+  var GOALS = {sound:'t034', flex:'t035', tech:'t036', speed:'t037', range:'t038', read:'t039'};
   var form = document.getElementById('qform'), res = document.getElementById('result');
-  form.addEventListener('change', function(){
+  function quiz(){
     var s = 0, n = 0;
     ['q1','q2'].forEach(function(q){ var c = form.querySelector('input[name="'+q+'"]:checked'); if (c) { s += +c.value; n++; } });
     var goals = Array.prototype.map.call(form.querySelectorAll('input[name="goal"]:checked'), function(c){ return c.value; });
     if (n < 2 || !goals.length) { res.classList.remove('show'); return; }
-    var k = s <= 1 ? 'b1' : (s <= 3 ? 'b2' : 'b3'), b = BOOKS[k];
+    var k = s <= 1 ? 'b1' : (s <= 3 ? 'b2' : 'b3'), i = info(k);
     var ul = document.getElementById('r-goals'); ul.innerHTML = '';
-    goals.forEach(function(g){ var li = document.createElement('li'); li.innerHTML = '<strong></strong>: '; li.querySelector('strong').textContent = GOALS[g].label; li.appendChild(document.createTextNode(GOALS[g][k])); ul.appendChild(li); });
-    document.getElementById('r-img').src = b.img; document.getElementById('r-img').alt = 'Cover of ' + b.title;
-    document.getElementById('r-title').textContent = b.title + ' · ' + b.price;
-    document.getElementById('r-text').textContent = b.text;
-    document.getElementById('r-buy').href = b.buy;
+    goals.forEach(function(g){ var li = document.createElement('li'); li.innerHTML = '<strong></strong>: '; li.querySelector('strong').textContent = T(GOALS[g]); li.appendChild(document.createTextNode(T('j_g_' + g + '_' + k))); ul.appendChild(li); });
+    document.getElementById('r-img').src = i.img; document.getElementById('r-img').alt = T('j_cover', {title: i.title});
+    document.getElementById('r-title').textContent = i.title + ' · ' + i.price;
+    document.getElementById('r-text').textContent = i.text;
+    document.getElementById('r-buy').href = i.buy;
     res.classList.add('show');
-  });
+  }
+  form.addEventListener('change', quiz);
 })();
 </script>
 <script>
@@ -628,7 +669,7 @@ footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
   }
 })();
 </script>
-<script data-goatcounter="https://liortrumpetacademy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script async="" data-goatcounter="https://liortrumpetacademy.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
 <script>
 document.querySelectorAll('.hrow').forEach(function(r){var t=r.querySelector('.vids,.xgrid'),bl=r.querySelector('.rbtn.l'),br=r.querySelector('.rbtn.r');if(!t||!bl||!br)return;
 bl.onclick=function(){t.scrollBy({left:-t.clientWidth*.8,behavior:'smooth'})};
