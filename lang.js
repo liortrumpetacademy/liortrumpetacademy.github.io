@@ -7,7 +7,12 @@
     { code: 'ja',      name: '日本語',    path: 'ja/' },
     { code: 'ko',      name: '한국어',    path: 'ko/' },
     { code: 'zh-Hans', name: '简体中文',  path: 'zh-cn/' },
-    { code: 'zh-Hant', name: '繁體中文',  path: 'zh-tw/' }
+    { code: 'zh-Hant', name: '繁體中文',  path: 'zh-tw/' },
+    { code: 'id',      name: 'Bahasa Indonesia', path: 'id/' },
+    { code: 'hi',      name: 'हिन्दी',    path: 'hi/' },
+    { code: 'fil',     name: 'Filipino', path: 'fil/' },
+    { code: 'ms',      name: 'Bahasa Melayu', path: 'ms/' },
+    { code: 'ta',      name: 'தமிழ்',     path: 'ta/' }
   ];
   var S = window.LTA_STRINGS || { en: {} }, P = window.LTA_PRODUCTS || {};
   var BASE = window.LTA_BASE || '';
@@ -58,7 +63,7 @@
 
   /* language selector */
   var wrap = document.createElement('nav'); wrap.className = 'lang';
-  wrap.setAttribute('aria-label', 'Language / 言語 / 언어 / 语言 / 語言');
+  wrap.setAttribute('aria-label', 'Language / 言語 / 언어 / 语言 / 語言 / Bahasa / भाषा / Wika / மொழி');
   var curName = LANGS.filter(function (x) { return x.code === cur; })[0].name;
   wrap.innerHTML = '<button id="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu">' +
     '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/>' +
