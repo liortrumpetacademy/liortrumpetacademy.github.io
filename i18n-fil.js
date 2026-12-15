@@ -163,6 +163,8 @@ window.LTA_STRINGS["fil"] = {
  "t160": "Ang iyong trumpeta, ang mga requirement ng audition at ang mga piyesang gusto mong pagsanayan.",
  "t161": "Mga sample na pahina mula sa PDF.",
  "t162": "© 2026 Lior Trumpet Academy · Mga lesson sa trumpeta at method book",
+ "t163": "Hirap tumugtog ng pedal C?",
+ "t164": "Subukan ang 1-2-3 na technique.",
  "j_look": "Silipin ang loob:",
  "j_buyp": "Bilhin na, {price}",
  "j_cover": "Pabalat ng {title}",

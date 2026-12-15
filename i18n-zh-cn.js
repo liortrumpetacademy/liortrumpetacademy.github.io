@@ -163,6 +163,8 @@ window.LTA_STRINGS["zh-Hans"] = {
  "t160": "你的小号、试奏要求，以及你想练习的乐谱。",
  "t161": "PDF样页。",
  "t162": "© 2026 Lior Trumpet Academy · 小号课程与教程",
+ "t163": "吹不出踏板音C？",
+ "t164": "试试1-2-3指法的小技巧。",
  "j_look": "试读：",
  "j_buyp": "立即购买，{price}",
  "j_cover": "{title} 封面",

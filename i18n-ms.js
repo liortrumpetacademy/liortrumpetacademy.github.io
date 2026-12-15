@@ -163,6 +163,8 @@ window.LTA_STRINGS["ms"] = {
  "t160": "Trompet anda, keperluan uji bakat dan skor muzik yang ingin anda latih.",
  "t161": "Contoh halaman daripada PDF.",
  "t162": "© 2026 Lior Trumpet Academy · Kelas trompet dan buku kaedah",
+ "t163": "Sukar memainkan pedal C?",
+ "t164": "Cuba helah 1-2-3 ini.",
  "j_look": "Lihat isi:",
  "j_buyp": "Beli sekarang, {price}",
  "j_cover": "Kulit buku {title}",

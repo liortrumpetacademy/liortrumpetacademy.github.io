@@ -163,6 +163,8 @@ window.LTA_STRINGS["en"] = {
  "t160": "Your trumpet, the audition requirements, and the music you want to work on.",
  "t161": "Sample pages from the PDF.",
  "t162": "© 2026 Lior Trumpet Academy · Trumpet lessons and method books",
+ "t163": "Can't play pedal C?",
+ "t164": "Try the 1-2-3 trick.",
  "j_look": "Look inside: ",
  "j_buyp": "Buy now, {price}",
  "j_cover": "Cover of {title}",

@@ -163,6 +163,8 @@ window.LTA_STRINGS["zh-Hant"] = {
  "t160": "你的小號、甄選簡章或要求，以及你想練習的樂譜。",
  "t161": "PDF試閱頁。",
  "t162": "© 2026 Lior Trumpet Academy · 小號課程與教本",
+ "t163": "吹不出踏板音C？",
+ "t164": "試試1-2-3指法的小技巧。",
  "j_look": "試閱：",
  "j_buyp": "立即購買，{price}",
  "j_cover": "{title} 封面",
