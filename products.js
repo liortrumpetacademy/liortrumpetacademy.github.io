@@ -100,6 +100,50 @@ window.LTA_PRODUCTS = {
     }
   },
 
+  'christmas2': {
+    title: 'Christmas Duets 2', price: '$9', cover: 'christmas2.jpg',
+    editions: {
+      en:        { url: 'https://liortrumpetacademy.gumroad.com/l/qhrbrp?wanted=true', status: 'available' },
+      ja:        { url: '', status: 'coming-soon' },
+      ko:        { url: '', status: 'coming-soon' },
+      'zh-Hans': { url: '', status: 'coming-soon' },
+      'zh-Hant': { url: '', status: 'coming-soon' }
+    }
+  },
+
+  'trios-quartets': {
+    title: 'Christmas Trios & Quartets', price: '$12', cover: 'trios-quartets.jpg',
+    editions: {
+      en:        { url: 'https://liortrumpetacademy.gumroad.com/l/giqmd?wanted=true', status: 'available' },
+      ja:        { url: '', status: 'coming-soon' },
+      ko:        { url: '', status: 'coming-soon' },
+      'zh-Hans': { url: '', status: 'coming-soon' },
+      'zh-Hant': { url: '', status: 'coming-soon' }
+    }
+  },
+
+  'teacher-kit': {
+    title: 'Trumpet Teacher Kit', price: '$19', cover: 'teacher-kit.jpg',
+    editions: {
+      en:        { url: 'https://liortrumpetacademy.gumroad.com/l/ecrssj?wanted=true', status: 'available' },
+      ja:        { url: '', status: 'coming-soon' },
+      ko:        { url: '', status: 'coming-soon' },
+      'zh-Hans': { url: '', status: 'coming-soon' },
+      'zh-Hant': { url: '', status: 'coming-soon' }
+    }
+  },
+
+  'teacher-kit-method': {
+    title: 'Teacher Kit for the Complete Trumpet Method', price: '$15', cover: 'teacher-kit-method.jpg',
+    editions: {
+      en:        { url: 'https://liortrumpetacademy.gumroad.com/l/olgxuj?wanted=true', status: 'available' },
+      ja:        { url: '', status: 'coming-soon' },
+      ko:        { url: '', status: 'coming-soon' },
+      'zh-Hans': { url: '', status: 'coming-soon' },
+      'zh-Hant': { url: '', status: 'coming-soon' }
+    }
+  },
+
   'free-legato': {
     title: 'Free 5-Minute Legato Warm-Up', price: 'Free', cover: 'warmup%20(1).jpg',
     editions: {
