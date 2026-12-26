@@ -252,6 +252,16 @@ html:lang(ta) body{font-family:Figtree,"Noto Sans Tamil","Tamil Sangam MN","Nirm
 html:lang(hi) h1,html:lang(hi) h2,html:lang(hi) h3{font-family:Fraunces,"Noto Serif Devanagari","Kohinoor Devanagari","Noto Sans Devanagari",serif;line-height:1.35}
 html:lang(ta) h1,html:lang(ta) h2,html:lang(ta) h3{font-family:Fraunces,"Noto Serif Tamil","Tamil Sangam MN","Noto Sans Tamil",serif;line-height:1.4}
 html:lang(ta) body{overflow-wrap:break-word}
+
+.newpill{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:8px 18px 8px 8px;border-radius:999px;background:rgba(255,255,255,.08);color:inherit;text-decoration:none;font-weight:600;font-size:.98rem;border:1px solid rgba(255,255,255,.18)}
+.newpill span{background:#E8781E;color:#fff;border-radius:999px;padding:3px 12px;font-size:.85rem;letter-spacing:.04em}
+.newpill:hover{background:rgba(255,255,255,.14)}
+.course{padding:64px 0 8px}
+.course-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.course-img img{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.course .price{font-size:1.15rem;margin:10px 0 20px}
+.course .price s{opacity:.6}
+@media (max-width:760px){.course-grid{grid-template-columns:1fr;gap:22px}}
 </style>
 </head>
 <body>
@@ -271,6 +281,7 @@ html:lang(ta) body{overflow-wrap:break-word}
 <script>(function(){var b=document.getElementById('tools-btn'),m=document.getElementById('tools-menu');function set(o){m.hidden=!o;b.setAttribute('aria-expanded',o);}b.addEventListener('click',function(e){e.stopPropagation();set(m.hidden);});document.addEventListener('click',function(e){if(!m.contains(e.target)&&!b.contains(e.target))set(false);},true);document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false);});})();</script>
 <header class="hero">
 <div class="wrap">
+<a class="newpill" href="#course"><span>NEW</span> Trumpet Essentials video course &middot; launch price $19 &rarr;</a>
 <h1 data-i18n="t001">Play trumpet with confidence,<br/>one step at a time</h1>
 <p data-i18n="t002">Trumpet method books and private online lessons from Lior Trumpet Academy, with more than 25 years of teaching experience in Germany and Austria.</p>
 <div class="row">
@@ -288,6 +299,18 @@ html:lang(ta) body{overflow-wrap:break-word}
 </header>
 <main>
 <div class="lang-banner" hidden="" id="lang-banner"></div>
+<section class="course" id="course">
+<div class="wrap course-grid">
+<a href="https://liortrumpetacademy.gumroad.com/l/sqlwr?code=LAUNCH19" class="course-img"><img alt="Trumpet Essentials, complete beginner video course" src="trumpet-essentials.jpg" width="1280" height="720" loading="lazy"/></a>
+<div>
+<p class="lvl">New video course</p>
+<h2>Trumpet Essentials</h2>
+<p>A complete video course for beginners: 11 lessons, about 50 minutes, 11 practice PDFs and sheet music. Breathing, buzzing, lip slurs, tonguing, scales, pedal tones, double and triple tonguing, and four melodies to finish. The notes light up on screen exactly as they are played.</p>
+<p class="price"><strong>$19</strong> <s>$29</s> &middot; launch price until January 9</p>
+<a class="btn" href="https://liortrumpetacademy.gumroad.com/l/sqlwr?code=LAUNCH19">Get the course</a>
+</div>
+</div>
+</section>
 <section class="shop" id="shop">
 <div class="wrap">
 <h2 data-i18n="t007">The Complete Trumpet Method</h2>
