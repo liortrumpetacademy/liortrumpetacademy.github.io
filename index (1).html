@@ -2,7 +2,7 @@
 
 <html data-lta-lang="en" dir="ltr" lang="en">
 <head>
-<meta name="p:domain_verify" content="16a49a4f1ad74eb41b9a58bc43c4439f"/>
+ <meta name="p:domain_verify" content="16a49a4f1ad74eb41b9a58bc43c4439f"/> 
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <title>Lior Trumpet Academy | Trumpet Lessons and Method Books</title>
@@ -212,6 +212,16 @@ details p{margin:.8em 0 0;color:var(--muted)}
 footer{padding:36px 0;color:var(--muted);text-align:center;font-size:.95rem}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 
+/* free tools menu */
+.tools{position:fixed;top:12px;left:12px;z-index:50;font:500 15px/1 Figtree,system-ui,sans-serif}
+#tools-btn{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:#B07A0F;color:#fff;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18);font:inherit;font-weight:700}
+#tools-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#tools-menu{position:absolute;left:0;top:calc(100% + 6px);min-width:220px;background:#fff;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.25);padding:6px;margin:0;list-style:none;display:flex;flex-direction:column}
+#tools-menu[hidden]{display:none}
+.more-free{font-size:.95rem}.more-free a{font-weight:700;white-space:nowrap}
+#tools-menu a{display:block;white-space:nowrap;padding:11px 14px;border-radius:8px;color:#1f2430;text-decoration:none;font:500 16px/1.2 system-ui,sans-serif}
+#tools-menu a:hover,#tools-menu a:focus-visible{background:#f2efe8;outline:2px solid #B07A0F;outline-offset:-2px}
+@media(max-width:600px){.tools{top:8px;left:8px;font-size:14px}#tools-btn{padding:8px 12px}}
 /* language selector and translated editions */
 .lang{position:fixed;top:12px;right:12px;z-index:50;font:500 15px/1 Figtree,system-ui,sans-serif}
 #lang-btn{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.95);color:#1f2430;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18);font:inherit}
@@ -242,11 +252,36 @@ html:lang(ta) body{font-family:Figtree,"Noto Sans Tamil","Tamil Sangam MN","Nirm
 html:lang(hi) h1,html:lang(hi) h2,html:lang(hi) h3{font-family:Fraunces,"Noto Serif Devanagari","Kohinoor Devanagari","Noto Sans Devanagari",serif;line-height:1.35}
 html:lang(ta) h1,html:lang(ta) h2,html:lang(ta) h3{font-family:Fraunces,"Noto Serif Tamil","Tamil Sangam MN","Noto Sans Tamil",serif;line-height:1.4}
 html:lang(ta) body{overflow-wrap:break-word}
+
+.newpill{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:8px 18px 8px 8px;border-radius:999px;background:rgba(255,255,255,.08);color:inherit;text-decoration:none;font-weight:600;font-size:.98rem;border:1px solid rgba(255,255,255,.18)}
+.newpill span{background:#E8781E;color:#fff;border-radius:999px;padding:3px 12px;font-size:.85rem;letter-spacing:.04em}
+.newpill:hover{background:rgba(255,255,255,.14)}
+.course{padding:64px 0 8px}
+.course-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.course-img img{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.course .price{font-size:1.15rem;margin:10px 0 20px}
+.course .price s{opacity:.6}
+@media (max-width:760px){.course-grid{grid-template-columns:1fr;gap:22px}}
 </style>
 </head>
 <body>
+<nav class="tools" aria-label="Free tools"><button id="tools-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="tools-menu">Free tools <span aria-hidden="true">&#9662;</span></button>
+<ul id="tools-menu" hidden>
+<li><a href="trumpet-tuner-metronome.html">Tuner</a></li>
+<li><a href="trumpet-tuner-metronome.html#metronome">Metronome</a></li>
+<li><a href="trumpet-tuner-metronome.html#timer">Practice timer</a></li>
+<li><a href="trumpet-fingering-chart.html">Fingering chart</a></li>
+<li><a href="easy-trumpet-songs.html">Easy songs (PDF)</a></li>
+<li><a href="trumpet-high-notes.html">High notes routine (PDF)</a></li>
+<li><a href="#free">Free warm-ups (PDF)</a></li>
+<li><a href="how-to-play-trumpet.html">First trumpet lesson</a></li>
+<li><a href="trumpet-embouchure.html">Embouchure guide</a></li>
+<li><a href="how-to-hold-a-trumpet.html">How to hold a trumpet</a></li>
+</ul></nav>
+<script>(function(){var b=document.getElementById('tools-btn'),m=document.getElementById('tools-menu');function set(o){m.hidden=!o;b.setAttribute('aria-expanded',o);}b.addEventListener('click',function(e){e.stopPropagation();set(m.hidden);});document.addEventListener('click',function(e){if(!m.contains(e.target)&&!b.contains(e.target))set(false);},true);document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false);});})();</script>
 <header class="hero">
 <div class="wrap">
+<a class="newpill" href="#course"><span>NEW</span> Trumpet Essentials video course &middot; launch price $19 &rarr;</a>
 <h1 data-i18n="t001">Play trumpet with confidence,<br/>one step at a time</h1>
 <p data-i18n="t002">Trumpet method books and private online lessons from Lior Trumpet Academy, with more than 25 years of teaching experience in Germany and Austria.</p>
 <div class="row">
@@ -264,6 +299,18 @@ html:lang(ta) body{overflow-wrap:break-word}
 </header>
 <main>
 <div class="lang-banner" hidden="" id="lang-banner"></div>
+<section class="course" id="course">
+<div class="wrap course-grid">
+<a href="https://liortrumpetacademy.gumroad.com/l/sqlwr?code=LAUNCH19" class="course-img"><img alt="Trumpet Essentials, complete beginner video course" src="trumpet-essentials.jpg" width="1280" height="720" loading="lazy"/></a>
+<div>
+<p class="lvl">New video course</p>
+<h2>Trumpet Essentials</h2>
+<p>A complete video course for beginners: 11 lessons, about 50 minutes, 11 practice PDFs and sheet music. Breathing, buzzing, lip slurs, tonguing, scales, pedal tones, double and triple tonguing, and four melodies to finish. The notes light up on screen exactly as they are played.</p>
+<p class="price"><strong>$19</strong> <s>$29</s> &middot; launch price until January 9</p>
+<a class="btn" href="https://liortrumpetacademy.gumroad.com/l/sqlwr?code=LAUNCH19">Get the course</a>
+</div>
+</div>
+</section>
 <section class="shop" id="shop">
 <div class="wrap">
 <h2 data-i18n="t007">The Complete Trumpet Method</h2>
@@ -582,6 +629,7 @@ html:lang(ta) body{overflow-wrap:break-word}
 <span class="tag" data-i18n="t094">Free</span>
 <h2 data-i18n="t005">Free warm-ups</h2>
 <p data-i18n="t095">Two free PDF warm-ups. Pick the one that fits your level.</p>
+<p class="more-free">Also free: <a href="trumpet-fingering-chart.html">fingering chart</a> · <a href="easy-trumpet-songs.html">easy songs</a> · <a href="trumpet-high-notes.html">high notes routine</a> · <a href="trumpet-tuner-metronome.html">tuner and metronome</a> · <a href="how-to-play-trumpet.html">your first trumpet lesson</a> · <a href="trumpet-embouchure.html">embouchure guide</a> · <a href="how-to-hold-a-trumpet.html">how to hold a trumpet</a></p>
 <div class="free2">
 <div class="fw">
 <img alt="Cover of the Free 5-Minute Legato Warm-Up" height="621" loading="lazy" src="warmup%20(1).jpg" width="480" data-product-img="free-legato"/>
