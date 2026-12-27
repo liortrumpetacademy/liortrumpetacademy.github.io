@@ -3,6 +3,7 @@ window.LTA_STRINGS = window.LTA_STRINGS || {};
 window.LTA_STRINGS["fil"] = {
  "t001": "Tumugtog ng trumpeta nang may kumpiyansa,<br/>isang hakbang sa bawat pagkakataon",
  "t002": "Mga method book sa trumpeta at pribadong online lesson mula sa Lior Trumpet Academy, na may higit 25 taong karanasan sa pagtuturo sa Germany at Austria.",
+ "t002a": "Propesyonal na aralin sa trumpeta at subok na mga method book para mapaganda ang iyong tunog, teknik at kumpiyansa — sa bawat antas.",
  "t003": "Tingnan ang mga libro",
  "t004": "Aling libro ang para sa akin?",
  "t005": "Libreng warm-up",

@@ -3,6 +3,7 @@ window.LTA_STRINGS = window.LTA_STRINGS || {};
 window.LTA_STRINGS["ms"] = {
  "t001": "Bermain trompet dengan yakin,<br/>selangkah demi selangkah",
  "t002": "Buku kaedah trompet dan kelas persendirian dalam talian daripada Lior Trumpet Academy, dengan lebih 25 tahun pengalaman mengajar di Jerman dan Austria.",
+ "t002a": "Pelajaran trompet profesional dan buku kaedah yang terbukti untuk meningkatkan bunyi, teknik dan keyakinan anda — di setiap tahap.",
  "t003": "Lihat buku",
  "t004": "Buku mana yang sesuai untuk saya?",
  "t005": "Memanaskan badan percuma",
