@@ -3,6 +3,7 @@ window.LTA_STRINGS = window.LTA_STRINGS || {};
 window.LTA_STRINGS["en"] = {
  "t001": "Play trumpet with confidence,<br/>one step at a time",
  "t002": "Trumpet method books and private online lessons from Lior Trumpet Academy, with more than 25 years of teaching experience in Germany and Austria.",
+ "t002a": "Professional trumpet lessons and proven method books to help you improve your sound, technique and confidence — at every level.",
  "t003": "Shop the books",
  "t004": "Which book is for me?",
  "t005": "Free warm-ups",
