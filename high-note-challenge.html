@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>High Note Challenge for Trumpet: How High Can You Play? | Lior Trumpet Academy</title>
+<meta name="description" content="A free trumpet range test in your browser. Play your highest note, the page hears it and shows your club: High G, High C, High E and above. Share your result card and challenge your friends."/>
+<link rel="canonical" href="https://liortrumpetacademy.github.io/high-note-challenge.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="High Note Challenge: how high can you play on trumpet?"/>
+<meta property="og:description" content="Play your highest note. The page hears it and gives you your club. Free, in your phone browser."/>
+<meta property="og:url" content="https://liortrumpetacademy.github.io/high-note-challenge.html"/>
+<meta property="og:image" content="https://liortrumpetacademy.github.io/cover-trumpet-high-notes.jpg"/>
+<meta name="theme-color" content="#12333A"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "High Note Challenge for Trumpet",
+ "url": "https://liortrumpetacademy.github.io/high-note-challenge.html",
+ "applicationCategory": "MusicApplication",
+ "operatingSystem": "Any",
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+ "publisher": {"@type": "Organization", "name": "Lior Trumpet Academy", "url": "https://liortrumpetacademy.github.io/"}
+}
+</script>
+<style>
+:root{--bg:#EDF1F4;--surface:#FFFFFF;--ink:#12262B;--muted:#51656B;--line:#CBD5DA;--brass:#B07A0F;--deep:#12333A;--deep-ink:#F2F6F7;--ok:#2E8B57;--off:#C0392B}
+@media (prefers-color-scheme:dark){:root{--bg:#0D1A1D;--surface:#14262A;--ink:#E8EEF0;--muted:#9FB2B8;--line:#294047;--brass:#E2A83B;--deep:#0A1417;--deep-ink:#E8EEF0;--ok:#4CC38A;--off:#E5675A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-size:18px;line-height:1.6}
+header.top{background:var(--deep);color:var(--deep-ink)}
+header.top .in{max-width:780px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+header.top a{color:var(--deep-ink);text-decoration:none;font-weight:700}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2}
+h1{font-size:2.1rem;margin:.2em 0 .3em}
+h2{font-size:1.5rem;margin:1.6em 0 .5em}
+.meta{color:var(--muted);font-size:.95rem}
+a{color:var(--brass)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px 20px;text-align:center;margin-top:20px}
+.lab{color:var(--muted);font-size:.9rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.now{font-family:Fraunces,Georgia,serif;font-size:4.4rem;font-weight:800;line-height:1;margin:6px 0 2px;min-height:4.6rem}
+.now small{font-size:1.8rem}
+.sub{color:var(--muted);font-size:1rem;min-height:1.6em}
+.hold{height:10px;border-radius:5px;background:var(--bg);border:1px solid var(--line);max-width:420px;margin:14px auto;overflow:hidden}
+.hold div{height:100%;width:0;background:var(--brass)}
+.best{margin:18px auto 0;max-width:480px;border-top:1px solid var(--line);padding-top:16px}
+.club{font-family:Fraunces,Georgia,serif;font-size:2.2rem;font-weight:800;color:var(--brass);line-height:1.15;min-height:2.6rem}
+.btn{display:inline-block;font:700 1.05rem Figtree,sans-serif;background:var(--brass);color:#fff;border:none;padding:13px 26px;border-radius:6px;cursor:pointer;margin:8px 4px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn[disabled]{opacity:.45;cursor:default}
+.err{color:var(--off);font-size:.95rem;min-height:1.4em}
+.ladder{list-style:none;padding:0;margin:18px auto 0;max-width:420px;text-align:left}
+.ladder li{display:flex;justify-content:space-between;padding:6px 10px;border-radius:6px;color:var(--muted);font-size:1rem}
+.ladder li.got{color:var(--ink);font-weight:700;background:var(--bg)}
+.ladder li.got span:last-child::after{content:" \2713";color:var(--ok)}
+#card{display:none;width:100%;max-width:360px;margin:16px auto 0;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.box{background:var(--surface);border-left:4px solid var(--brass);padding:14px 18px;margin:1.4em 0}
+.cta{background:var(--deep);color:var(--deep-ink);padding:22px;margin:2em 0;border-radius:6px}
+.cta a.go{display:inline-block;background:var(--brass);color:#fff;padding:10px 18px;border-radius:4px;text-decoration:none;font-weight:700;margin-top:8px}
+footer{color:var(--muted);text-align:center;font-size:.9rem;padding:30px 20px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a href="./">Lior Trumpet Academy</a><a href="./#shop">Books</a></div></header>
+<main>
+<p class="meta">Free practice tools</p>
+<h1>High Note Challenge: How High Can You Play?</h1>
+<p>Warm up, press Start and play your highest note. Hold it for half a second. The page hears it and shows your club, from the G above the staff up to Double High C and beyond. Then save your result card and challenge your friends.</p>
+
+<section class="panel">
+<div class="lab">Now playing</div>
+<div class="now" id="now">&ndash;</div>
+<div class="sub" id="nowSub">Press Start, then play a clear, steady note</div>
+<div class="hold"><div id="holdBar"></div></div>
+<button class="btn" id="start" data-goatcounter-click="hn-start">Start</button>
+<button class="btn ghost" id="reset">Reset</button>
+<div class="err" id="err"></div>
+
+<div class="best">
+<div class="lab">Your highest note</div>
+<div class="now" id="best" style="font-size:3.2rem;min-height:3.4rem">&ndash;</div>
+<div class="club" id="club">&nbsp;</div>
+<ul class="ladder" id="ladder"></ul>
+<button class="btn" id="make" disabled data-goatcounter-click="hn-card">Make my result card</button>
+<canvas id="cv" width="1080" height="1350" hidden></canvas>
+<img id="card" alt="Your High Note Challenge result card"/>
+<div id="shareRow" hidden>
+<button class="btn" id="share" data-goatcounter-click="hn-share">Share</button>
+<a class="btn ghost" id="save" download="high-note-challenge.png" data-goatcounter-click="hn-save">Save image</a>
+</div>
+</div>
+</section>
+
+<div class="box"><strong>Use air, not pressure.</strong> Warm up first and play high notes only for a few minutes. If you need to press the mouthpiece hard against your lips, the note is not ready yet. Rest, and try again tomorrow. A high note held with a relaxed sound counts more than a squeak.</div>
+
+<h2>How it works</h2>
+<ul>
+<li>Allow the microphone when your browser asks. Nothing is recorded or sent anywhere: the sound is analysed only on your phone.</li>
+<li>The note is shown in <strong>written pitch for B-flat trumpet</strong>, the note you read in your music. High C is the C two ledger lines above the staff.</li>
+<li>A note counts when you hold it steady for half a second. Short squeaks do not count.</li>
+<li>Play about a hand's width or more from the phone, at a normal volume, in a quiet room.</li>
+</ul>
+
+<h2>The clubs</h2>
+<p>The first goals are the G and A just above the staff. High C, two ledger lines above the staff, is the top note of most method books. The High G and High A Clubs are one octave above the staff, and everything from Double High C up is the territory of lead players.</p>
+
+<div class="cta">
+<strong>Want to go higher?</strong><br/>
+The free <a href="trumpet-high-notes.html" style="color:#E2A83B">High Notes Routine</a> has 10 exercises for range. For a complete plan, <em>Trumpet Mastery</em> has a full lesson on the high register, from the mouthpiece alone up to high C, with original etudes.<br/>
+<a class="go" href="https://liortrumpetacademy.gumroad.com/l/rjepuq" data-goatcounter-click="hn-mastery">See Trumpet Mastery</a>
+</div>
+
+<p>Also free: the <a href="trumpet-fingering-game.html">Fingering Speed Game</a>, the <a href="trumpet-tuner-metronome.html">trumpet tuner and metronome</a> and the <a href="trumpet-fingering-chart.html">fingering chart</a>.</p>
+</main>
+<footer>&copy; 2026 Lior Trumpet Academy &middot; <a href="./">Trumpet lessons and method books</a></footer>
+
+<script>
+(function(){
+function $(id){return document.getElementById(id);}
+var ctx=null, stream=null, an=null, buf=null, running=false, hist=[];
+var PC=[['C',0,''],['C',0,'\u266F'],['D',1,''],['E',2,'\u266D'],['E',2,''],['F',3,''],['F',3,'\u266F'],['G',4,''],['A',5,'\u266D'],['A',5,''],['B',6,'\u266D'],['B',6,'']];
+// written MIDI thresholds
+var CLUBS=[[79,'G above the staff'],[81,'A above the staff'],[82,'B\u266D above the staff'],[84,'High C Club'],[86,'High D Club'],[88,'High E Club'],[89,'High F Club'],[91,'High G Club'],[93,'High A Club'],[96,'Double High C Club'],[98,'Double High D Club'],[100,'Double High E Club'],[101,'Double High F Club'],[103,'Double High G Club'],[105,'Double High A Club']];
+function name(m){ var p=PC[((m%12)+12)%12]; return {txt:p[0]+p[2], oct:Math.floor(m/12)-1, li:p[1], acc:p[2]}; }
+function clubOf(m){ var c=null; CLUBS.forEach(function(x){ if(m>=x[0]) c=x[1]; }); return c; }
+function drawLadder(best){
+  var h=''; CLUBS.forEach(function(x){ var n=name(x[0]); h+='<li class="'+(best>=x[0]?'got':'')+'"><span>'+x[1]+'</span><span>'+n.txt+n.oct+'</span></li>'; });
+  $('ladder').innerHTML=h;
+}
+var best=-1;
+try{ var s=parseInt(localStorage.getItem('lta_hn_best')); if(s>40&&s<110) best=s; }catch(e){}
+function showBest(){
+  if(best<0){ $('best').innerHTML='&ndash;'; $('club').innerHTML='&nbsp;'; $('make').disabled=true; drawLadder(-1); return; }
+  var n=name(best); $('best').innerHTML=n.txt+'<small>'+n.oct+'</small>';
+  var c=clubOf(best); $('club').textContent= c ? c : 'Next goal: the G above the staff';
+  $('make').disabled=false; drawLadder(best);
+}
+showBest();
+
+function detect(x, sr){
+  var N=x.length, rms=0, i;
+  for(i=0;i<N;i++) rms+=x[i]*x[i];
+  rms=Math.sqrt(rms/N); if(rms<0.012) return -1;
+  var W=Math.floor(N/2), minT=Math.floor(sr/3600), maxT=Math.min(W, Math.floor(sr/90));
+  var nsdf=new Float32Array(maxT+2), t, r, m;
+  for(t=minT;t<=maxT;t++){ r=0; m=0; for(i=0;i<W;i++){ var a=x[i], b=x[i+t]; r+=a*b; m+=a*a+b*b; } nsdf[t]= m>0 ? 2*r/m : 0; }
+  var peaks=[], bestV=0, pos=false, cur=-1, curV=-1;
+  for(t=minT+1;t<maxT;t++){
+    if(nsdf[t]>0 && nsdf[t-1]<=0){ pos=true; cur=-1; curV=-1; }
+    if(pos && nsdf[t]>curV && nsdf[t]>=nsdf[t-1] && nsdf[t]>=nsdf[t+1]){ cur=t; curV=nsdf[t]; }
+    if(pos && nsdf[t]<=0 && nsdf[t-1]>0){ if(cur>0){ peaks.push(cur); if(curV>bestV) bestV=curV; } pos=false; }
+  }
+  if(pos && cur>0){ peaks.push(cur); if(curV>bestV) bestV=curV; }
+  if(bestV<0.7) return -1;
+  for(var k=0;k<peaks.length;k++){
+    var p=peaks[k];
+    if(nsdf[p]>=0.9*bestV){
+      var y0=nsdf[p-1], y1=nsdf[p], y2=nsdf[p+1], d=(y0-2*y1+y2), sh= d!==0 ? 0.5*(y0-y2)/d : 0;
+      return sr/(p+sh);
+    }
+  }
+  return -1;
+}
+var cand=-1, candT=0, lastSeen=0, HOLD=500;
+function loop(){
+  if(!running) return;
+  an.getFloatTimeDomainData(buf);
+  var f=detect(buf, ctx.sampleRate), now=performance.now();
+  if(f>0){
+    var midi=69+12*Math.log2(f/440)+2, m=Math.round(midi), cents=(midi-m)*100;
+    if(m<54||m>107){ requestAnimationFrame(loop); return; }
+    var n=name(m); $('now').innerHTML=n.txt+'<small>'+n.oct+'</small>';
+    if(m!==cand || Math.abs(cents)>45){ cand=m; candT=now; }
+    var held=now-candT, pr=Math.min(1,held/HOLD);
+    $('holdBar').style.width=(pr*100)+'%';
+    if(held>=HOLD){
+      $('nowSub').textContent='Counted!';
+      if(m>best){ best=m; try{localStorage.setItem('lta_hn_best',best);}catch(e){} showBest(); }
+    } else $('nowSub').textContent='Hold it\u2026';
+    lastSeen=now;
+  } else if(now-lastSeen>350){ cand=-1; $('holdBar').style.width='0'; $('nowSub').textContent='Listening\u2026 play a steady note'; }
+  requestAnimationFrame(loop);
+}
+function stop(){ running=false; if(stream) stream.getTracks().forEach(function(t){t.stop();}); stream=null; $('start').textContent='Start'; $('holdBar').style.width='0'; $('now').innerHTML='&ndash;'; $('nowSub').textContent='Press Start, then play a clear, steady note'; }
+$('start').onclick=function(){
+  if(running){ stop(); return; }
+  $('err').textContent='';
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){ $('err').textContent='This browser does not give access to the microphone. Try Chrome or Safari.'; return; }
+  var A=window.AudioContext||window.webkitAudioContext; if(!ctx) ctx=new A(); if(ctx.state==='suspended') ctx.resume();
+  var btn=this;
+  navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}}).then(function(s){
+    stream=s; var src=ctx.createMediaStreamSource(s); an=ctx.createAnalyser(); an.fftSize=2048; buf=new Float32Array(an.fftSize); src.connect(an);
+    running=true; btn.textContent='Stop'; $('nowSub').textContent='Listening\u2026 play a steady note'; loop();
+  }).catch(function(){ $('err').textContent='The microphone is blocked. Allow it in your browser settings and press Start again.'; });
+};
+$('reset').onclick=function(){ best=-1; try{localStorage.removeItem('lta_hn_best');}catch(e){} showBest(); $('card').style.display='none'; $('shareRow').hidden=true; };
+document.addEventListener('visibilitychange',function(){ if(document.hidden && running) stop(); });
+
+/* result card */
+function drawStaff(c, x0, x1, yb, sp, m){
+  c.strokeStyle='#F2E6CC'; c.lineWidth=3;
+  for(var i=0;i<5;i++){ c.beginPath(); c.moveTo(x0,yb-i*sp); c.lineTo(x1,yb-i*sp); c.stroke(); }
+  c.fillStyle='#F2E6CC'; c.font=Math.round(sp*4.4)+'px "Noto Music","Bravura","Segoe UI Symbol","Apple Symbols",serif'; c.textBaseline='alphabetic';
+  c.fillText('\uD834\uDD1E', x0+10, yb+sp*0.9);
+  var n=name(m), d=n.oct*7+n.li, va=d>=50; if(va) d-=7; var y=yb-(d-30)*sp/2, xn=(x0+x1)/2+40;
+  if(va){ c.fillStyle='#F2E6CC'; c.font='italic bold '+Math.round(sp*1.2)+'px Georgia,serif'; c.textAlign='center'; c.fillText('8va', xn, yb-(d-30)*sp/2-sp*1.6); c.textAlign='left'; }
+  c.lineWidth=3;
+  for(var k=40;k<=d;k+=2){ var yl=yb-(k-30)*sp/2; c.beginPath(); c.moveTo(xn-sp*1.1,yl); c.lineTo(xn+sp*1.1,yl); c.stroke(); }
+  for(var k2=28;k2>=d;k2-=2){ var yl2=yb-(k2-30)*sp/2; c.beginPath(); c.moveTo(xn-sp*1.1,yl2); c.lineTo(xn+sp*1.1,yl2); c.stroke(); }
+  c.save(); c.translate(xn,y); c.rotate(-0.35); c.fillStyle='#E8781E'; c.beginPath(); c.ellipse(0,0,sp*0.66,sp*0.46,0,0,Math.PI*2); c.fill(); c.restore();
+  if(n.acc){ c.fillStyle='#E8781E'; c.font='bold '+Math.round(sp*2.2)+'px serif'; c.textAlign='right'; c.fillText(n.acc, xn-sp*1.05, y+sp*0.7); c.textAlign='left'; }
+}
+$('make').onclick=function(){
+  if(best<0) return;
+  var cv=$('cv'), c=cv.getContext('2d'), W=1080, H=1350;
+  var g=c.createLinearGradient(0,0,0,H); g.addColorStop(0,'#1f1a17'); g.addColorStop(1,'#2b2119'); c.fillStyle=g; c.fillRect(0,0,W,H);
+  c.textAlign='center'; c.fillStyle='#C58A1C'; c.font='700 34px Figtree,sans-serif'; c.fillText('LIOR TRUMPET ACADEMY',W/2,110);
+  c.fillStyle='#FFF4DC'; c.font='800 74px Fraunces,Georgia,serif'; c.fillText('HIGH NOTE CHALLENGE',W/2,205);
+  c.fillStyle='#C58A1C'; c.font='italic 38px Georgia,serif'; c.fillText('My highest note on trumpet',W/2,265);
+  c.fillStyle='rgba(255,255,255,.05)'; c.fillRect(110,320,860,520);
+  c.textAlign='left'; drawStaff(c,150,930,690,34,best); c.textAlign='center';
+  var n=name(best), cl=clubOf(best)||'On the way to the G above the staff';
+  c.fillStyle='#FFF4DC'; c.font='800 150px Fraunces,Georgia,serif'; c.fillText(n.txt+n.oct,W/2,930);
+  c.fillStyle='#E8781E'; c.font='800 68px Fraunces,Georgia,serif'; c.fillText(cl,W/2,1020);
+  c.fillStyle='#CFC3AA'; c.font='500 30px Figtree,sans-serif'; c.fillText('Written pitch, B-flat trumpet',W/2,1075);
+  c.fillStyle='#E8781E'; c.beginPath(); if(c.roundRect) c.roundRect(170,1140,740,92,46); else c.rect(170,1140,740,92); c.fill();
+  c.fillStyle='#1f1a17'; c.font='700 40px Figtree,sans-serif'; c.fillText('Can you beat it?',W/2,1200);
+  c.fillStyle='#FFF4DC'; c.font='500 30px Figtree,sans-serif'; c.fillText('liortrumpetacademy.github.io/high-note-challenge.html',W/2,1295);
+  var url=cv.toDataURL('image/png'); $('card').src=url; $('card').style.display='block'; $('save').href=url; $('shareRow').hidden=false;
+};
+$('share').onclick=function(){
+  var cv=$('cv'), text='My highest note on trumpet: '+$('club').textContent+'. Can you beat it?', link='https://liortrumpetacademy.github.io/high-note-challenge.html';
+  cv.toBlob(function(b){
+    var f=new File([b],'high-note-challenge.png',{type:'image/png'});
+    if(navigator.canShare && navigator.canShare({files:[f]})){ navigator.share({files:[f],text:text+' '+link}).catch(function(){}); }
+    else if(navigator.share){ navigator.share({text:text,url:link}).catch(function(){}); }
+    else { try{ navigator.clipboard.writeText(text+' '+link); }catch(e){} $('err').textContent='Link copied. Save the image and post it with the link.'; }
+  });
+};
+})();
+</script>
+<script async="" data-goatcounter="https://liortrumpetacademy.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

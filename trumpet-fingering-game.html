@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Trumpet Fingering Game: Free 60-Second Speed Quiz | Lior Trumpet Academy</title>
+<meta name="description" content="A free trumpet fingering quiz and speed game. A note appears on the staff, you press the right valves. How many can you get in 60 seconds? Three levels, from the first notes to high C."/>
+<link rel="canonical" href="https://liortrumpetacademy.github.io/trumpet-fingering-game.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Trumpet Fingering Speed Game: how many in 60 seconds?"/>
+<meta property="og:description" content="A note appears, you press the valves. Free trumpet fingering quiz in your browser."/>
+<meta property="og:url" content="https://liortrumpetacademy.github.io/trumpet-fingering-game.html"/>
+<meta property="og:image" content="https://liortrumpetacademy.github.io/cover-trumpet-fingering-chart.jpg"/>
+<meta name="theme-color" content="#12333A"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Trumpet Fingering Speed Game",
+ "url": "https://liortrumpetacademy.github.io/trumpet-fingering-game.html",
+ "applicationCategory": "GameApplication",
+ "operatingSystem": "Any",
+ "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+ "publisher": {"@type": "Organization", "name": "Lior Trumpet Academy", "url": "https://liortrumpetacademy.github.io/"}
+}
+</script>
+<style>
+:root{--bg:#EDF1F4;--surface:#FFFFFF;--ink:#12262B;--muted:#51656B;--line:#CBD5DA;--brass:#B07A0F;--deep:#12333A;--deep-ink:#F2F6F7;--ok:#2E8B57;--off:#C0392B}
+@media (prefers-color-scheme:dark){:root{--bg:#0D1A1D;--surface:#14262A;--ink:#E8EEF0;--muted:#9FB2B8;--line:#294047;--brass:#E2A83B;--deep:#0A1417;--deep-ink:#E8EEF0;--ok:#4CC38A;--off:#E5675A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-size:18px;line-height:1.6}
+header.top{background:var(--deep);color:var(--deep-ink)}
+header.top .in{max-width:780px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+header.top a{color:var(--deep-ink);text-decoration:none;font-weight:700}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2}
+h1{font-size:2.1rem;margin:.2em 0 .3em}
+h2{font-size:1.5rem;margin:1.6em 0 .5em}
+.meta{color:var(--muted);font-size:.95rem}
+a{color:var(--brass)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 16px 22px;text-align:center;margin-top:20px;user-select:none;-webkit-user-select:none}
+.hud{display:flex;justify-content:space-between;font-weight:700;font-size:1.05rem;margin-bottom:6px}
+.hud .t{font-family:Fraunces,Georgia,serif;font-size:1.6rem}
+#staff{width:100%;max-width:420px;height:auto;display:block;margin:0 auto;background:#fff;border-radius:8px}
+.fb{min-height:1.7em;font-weight:700;margin:6px 0 2px}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--off)}
+.valves{display:flex;gap:14px;justify-content:center;margin:14px 0 8px}
+.v{width:78px;height:78px;border-radius:50%;border:3px solid var(--line);background:var(--bg);color:var(--ink);font:800 1.8rem Fraunces,Georgia,serif;cursor:pointer;touch-action:manipulation}
+.v.on{background:var(--brass);border-color:var(--brass);color:#fff;transform:translateY(3px)}
+.btn{display:inline-block;font:700 1.05rem Figtree,sans-serif;background:var(--brass);color:#fff;border:none;padding:13px 26px;border-radius:6px;cursor:pointer;margin:8px 4px;text-decoration:none;touch-action:manipulation}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.play{min-width:220px;font-size:1.15rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0}
+.lvl{font:700 .95rem Figtree,sans-serif;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);cursor:pointer}
+.lvl.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.end{display:none}
+.score{font-family:Fraunces,Georgia,serif;font-size:4.4rem;font-weight:800;line-height:1;margin:6px 0}
+#card{display:none;width:100%;max-width:360px;margin:16px auto 0;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.box{background:var(--surface);border-left:4px solid var(--brass);padding:14px 18px;margin:1.4em 0}
+.cta{background:var(--deep);color:var(--deep-ink);padding:22px;margin:2em 0;border-radius:6px}
+.cta a.go{display:inline-block;background:var(--brass);color:#fff;padding:10px 18px;border-radius:4px;text-decoration:none;font-weight:700;margin-top:8px}
+footer{color:var(--muted);text-align:center;font-size:.9rem;padding:30px 20px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a href="./">Lior Trumpet Academy</a><a href="./#shop">Books</a></div></header>
+<main>
+<p class="meta">Free practice tools</p>
+<h1>Trumpet Fingering Speed Game</h1>
+<p>A note appears on the staff. Press the valves you need and tap <strong>Play</strong>. For an open note, press no valve and just tap Play. How many fingerings can you get right in 60 seconds?</p>
+
+<section class="panel">
+<div class="row" id="levels">
+<button class="lvl on" data-l="1">Level 1 &middot; First notes</button>
+<button class="lvl" data-l="2">Level 2 &middot; Sharps and flats</button>
+<button class="lvl" data-l="3">Level 3 &middot; Full range</button>
+</div>
+<div class="hud"><span>Score: <span id="sc">0</span></span><span class="t" id="tm">60</span><span>Best: <span id="bs">0</span></span></div>
+<svg id="staff" viewBox="0 0 420 230" aria-label="Note on the staff"></svg>
+<div class="fb" id="fb">&nbsp;</div>
+<div id="game">
+<div class="valves"><button class="v" data-v="1" aria-label="Valve 1">1</button><button class="v" data-v="2" aria-label="Valve 2">2</button><button class="v" data-v="3" aria-label="Valve 3">3</button></div>
+<button class="btn play" id="play">Start the game</button>
+</div>
+<div class="end" id="end">
+<div class="meta">Your score</div>
+<div class="score" id="final">0</div>
+<div id="endMsg" style="font-weight:700"></div>
+<button class="btn" id="again" data-goatcounter-click="fg-again">Play again</button>
+<button class="btn ghost" id="make" data-goatcounter-click="fg-card">Make my result card</button>
+<canvas id="cv" width="1080" height="1350" hidden></canvas>
+<img id="card" alt="Your Fingering Speed Game result card"/>
+<div id="shareRow" hidden>
+<button class="btn" id="share" data-goatcounter-click="fg-share">Share</button>
+<a class="btn ghost" id="save" download="trumpet-fingering-game.png" data-goatcounter-click="fg-save">Save image</a>
+</div>
+</div>
+</section>
+<p class="meta" style="text-align:center">On a computer you can also use the keys 1, 2 and 3 for the valves and Space or Enter for Play.</p>
+
+<div class="box"><strong>A wrong answer is not lost.</strong> When you miss, the game shows the right fingering for a moment. Play a round every day for a week and you will know every fingering by heart.</div>
+
+<h2>The three levels</h2>
+<ul>
+<li><strong>Level 1 &middot; First notes:</strong> the natural notes from low C to the C in the staff.</li>
+<li><strong>Level 2 &middot; Sharps and flats:</strong> every note from low C to high G, with sharps and flats.</li>
+<li><strong>Level 3 &middot; Full range:</strong> every note from low F-sharp to high C.</li>
+</ul>
+<p>All notes are written pitch for B-flat trumpet, with the standard fingerings. Need a reminder? See the free <a href="trumpet-fingering-chart.html">trumpet fingering chart</a>.</p>
+
+<div class="cta">
+<strong>Know your fingerings? Now make them music.</strong><br/>
+<em>Trumpet Essentials</em> is a complete beginner video course that takes you from the first notes to real music, step by step.<br/>
+<a class="go" href="https://liortrumpetacademy.gumroad.com/l/sqlwr" data-goatcounter-click="fg-essentials">See Trumpet Essentials</a>
+</div>
+
+<p>Also free: the <a href="high-note-challenge.html">High Note Challenge</a>, the <a href="trumpet-tuner-metronome.html">trumpet tuner and metronome</a> and <a href="easy-trumpet-songs.html">easy trumpet songs</a>.</p>
+</main>
+<footer>&copy; 2026 Lior Trumpet Academy &middot; <a href="./">Trumpet lessons and method books</a></footer>
+
+<script>
+(function(){
+function $(id){return document.getElementById(id);}
+// written MIDI -> valves
+var FG={54:'123',55:'13',56:'23',57:'12',58:'1',59:'2',60:'',61:'123',62:'13',63:'23',64:'12',65:'1',66:'2',67:'',68:'23',69:'12',70:'1',71:'2',72:'',73:'12',74:'1',75:'2',76:'',77:'1',78:'2',79:'',80:'23',81:'12',82:'1',83:'2',84:''};
+var NAT={0:['C',0],2:['D',1],4:['E',2],5:['F',3],7:['G',4],9:['A',5],11:['B',6]};
+var SH={1:['C',0],3:['D',1],6:['F',3],8:['G',4],10:['A',5]}, FL={1:['D',1],3:['E',2],6:['G',4],8:['A',5],10:['B',6]};
+function pool(l){ var a=[],m; if(l===1){ for(m=60;m<=72;m++) if(NAT[m%12]) a.push(m); } else if(l===2){ for(m=60;m<=79;m++) a.push(m); } else { for(m=54;m<=84;m++) a.push(m); } return a; }
+function spell(m){ var pc=m%12, oct=Math.floor(m/12)-1; if(NAT[pc]) return {l:NAT[pc][0],li:NAT[pc][1],acc:'',oct:oct};
+  var useFlat=Math.random()<0.5, s=useFlat?FL[pc]:SH[pc]; return {l:s[0],li:s[1],acc:useFlat?'\u266D':'\u266F',oct:oct}; }
+var level=1, cur=null, pressed={1:false,2:false,3:false}, score=0, t0=0, timer=null, playing=false, lock=false, last=-1, AC=null;
+function best(){ try{ return parseInt(localStorage.getItem('lta_fg_best_'+level))||0; }catch(e){ return 0; } }
+function setBest(v){ try{ localStorage.setItem('lta_fg_best_'+level,v); }catch(e){} }
+$('bs').textContent=best();
+
+function svg(sp){
+  var S='', y0=150, x0=20, x1=400, i;
+  for(i=0;i<5;i++) S+='<line x1="'+x0+'" x2="'+x1+'" y1="'+(y0-i*16)+'" y2="'+(y0-i*16)+'" stroke="#12262B" stroke-width="1.6"/>';
+  S+='<text x="26" y="'+(y0+20)+'" font-size="102" font-family="Noto Music,Bravura,Segoe UI Symbol,Apple Symbols,serif" fill="#12262B">\uD834\uDD1E</text>';
+  if(sp){
+    var d=sp.oct*7+sp.li, y=y0-(d-30)*8, xn=250, k;
+    for(k=40;k<=d;k+=2) S+='<line x1="'+(xn-19)+'" x2="'+(xn+19)+'" y1="'+(y0-(k-30)*8)+'" y2="'+(y0-(k-30)*8)+'" stroke="#12262B" stroke-width="1.6"/>';
+    for(k=28;k>=d;k-=2) S+='<line x1="'+(xn-19)+'" x2="'+(xn+19)+'" y1="'+(y0-(k-30)*8)+'" y2="'+(y0-(k-30)*8)+'" stroke="#12262B" stroke-width="1.6"/>';
+    S+='<ellipse cx="'+xn+'" cy="'+y+'" rx="11" ry="7.6" transform="rotate(-20 '+xn+' '+y+')" fill="#12262B"/>';
+    var up=d<34; S+='<line x1="'+(up?xn+10:xn-10)+'" x2="'+(up?xn+10:xn-10)+'" y1="'+y+'" y2="'+(up?y-54:y+54)+'" stroke="#12262B" stroke-width="1.8"/>';
+    if(sp.acc) S+='<text x="'+(xn-24)+'" y="'+(y+(sp.acc==='\u266D'?6:11))+'" text-anchor="end" font-size="34" font-family="serif" fill="#12262B">'+sp.acc+'</text>';
+  }
+  $('staff').innerHTML=S;
+}
+svg(null);
+function next(){
+  var p=pool(level), m; do{ m=p[Math.floor(Math.random()*p.length)]; }while(m===last && p.length>1);
+  last=m; cur={m:m,sp:spell(m)}; svg(cur.sp);
+}
+function clearValves(){ pressed={1:false,2:false,3:false}; document.querySelectorAll('.v').forEach(function(b){b.classList.remove('on');}); }
+function showValves(f){ document.querySelectorAll('.v').forEach(function(b){ b.classList.toggle('on', f.indexOf(b.dataset.v)>=0); }); }
+function tone(m,ok){
+  try{ var A=window.AudioContext||window.webkitAudioContext; if(!AC) AC=new A(); if(AC.state==='suspended') AC.resume();
+    var t=AC.currentTime, o=AC.createOscillator(), g=AC.createGain(), f=AC.createBiquadFilter();
+    o.type= ok ? 'sawtooth' : 'square'; o.frequency.value= ok ? 440*Math.pow(2,(m-2-69)/12) : 110;
+    f.type='lowpass'; f.frequency.value= ok ? 2200 : 600;
+    g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(ok?0.18:0.08,t+0.02); g.gain.exponentialRampToValueAtTime(0.0001,t+(ok?0.35:0.18));
+    o.connect(f); f.connect(g); g.connect(AC.destination); o.start(t); o.stop(t+0.4);
+  }catch(e){}
+}
+function answer(){
+  if(!playing||lock) return;
+  var got=['1','2','3'].filter(function(k){return pressed[k];}).join(''), want=FG[cur.m];
+  var nm=cur.sp.l+cur.sp.acc+cur.sp.oct;
+  if(got===want){ score++; $('sc').textContent=score; $('fb').textContent='Right! '+nm+' = '+(want||'open'); $('fb').className='fb ok'; tone(cur.m,true); clearValves(); next(); }
+  else { lock=true; tone(cur.m,false); $('fb').textContent=nm+' is '+(want?want.split('').join('-'):'open (no valves)'); $('fb').className='fb no'; showValves(want);
+    setTimeout(function(){ lock=false; clearValves(); if(playing) next(); },1100); }
+}
+function start(){
+  score=0; $('sc').textContent=0; playing=true; lock=false; clearValves(); $('end').style.display='none'; $('game').style.display='block';
+  $('play').textContent='Play'; $('fb').innerHTML='&nbsp;'; $('fb').className='fb'; $('card').style.display='none'; $('shareRow').hidden=true;
+  t0=performance.now(); next();
+  clearInterval(timer); timer=setInterval(function(){ var left=Math.max(0,60-(performance.now()-t0)/1000); $('tm').textContent=Math.ceil(left); if(left<=0) finish(); },200);
+  if(window.goatcounter&&window.goatcounter.count) try{ window.goatcounter.count({path:'fg-start-level-'+level,event:true}); }catch(e){}
+}
+function finish(){
+  playing=false; clearInterval(timer); $('tm').textContent='0'; clearValves(); svg(null);
+  $('game').style.display='none'; $('end').style.display='block'; $('final').textContent=score; $('fb').innerHTML='&nbsp;';
+  var b=best(), msg;
+  if(score>b){ setBest(score); $('bs').textContent=score; msg= b>0 ? 'New personal best!' : 'Your first score. Can you beat it?'; }
+  else msg='Your best on this level: '+b;
+  $('endMsg').textContent=msg;
+}
+$('play').onclick=function(){ if(!playing) start(); else answer(); };
+document.querySelectorAll('.v').forEach(function(b){
+  b.addEventListener('pointerdown',function(e){ e.preventDefault(); if(!playing||lock) return; var k=b.dataset.v; pressed[k]=!pressed[k]; b.classList.toggle('on',pressed[k]); });
+});
+document.querySelectorAll('.lvl').forEach(function(b){ b.onclick=function(){ if(playing) return; level=parseInt(b.dataset.l); document.querySelectorAll('.lvl').forEach(function(x){x.classList.toggle('on',x===b);}); $('bs').textContent=best(); }; });
+$('again').onclick=start;
+document.addEventListener('keydown',function(e){
+  if(e.key==='1'||e.key==='2'||e.key==='3'){ if(playing&&!lock){ pressed[e.key]=!pressed[e.key]; document.querySelector('.v[data-v="'+e.key+'"]').classList.toggle('on',pressed[e.key]); } }
+  else if(e.key===' '||e.key==='Enter'){ if(document.activeElement && document.activeElement.tagName==='A') return; e.preventDefault(); if(!playing && $('end').style.display!=='block') start(); else answer(); }
+});
+var LV=['','Level 1 \u00B7 First notes','Level 2 \u00B7 Sharps and flats','Level 3 \u00B7 Full range'];
+$('make').onclick=function(){
+  var cv=$('cv'), c=cv.getContext('2d'), W=1080, H=1350;
+  var g=c.createLinearGradient(0,0,0,H); g.addColorStop(0,'#1f1a17'); g.addColorStop(1,'#2b2119'); c.fillStyle=g; c.fillRect(0,0,W,H);
+  c.textAlign='center'; c.fillStyle='#C58A1C'; c.font='700 34px Figtree,sans-serif'; c.fillText('LIOR TRUMPET ACADEMY',W/2,110);
+  c.fillStyle='#FFF4DC'; c.font='800 76px Fraunces,Georgia,serif'; c.fillText('FINGERING SPEED GAME',W/2,210);
+  c.fillStyle='#C58A1C'; c.font='italic 40px Georgia,serif'; c.fillText('Trumpet fingerings in 60 seconds',W/2,275);
+  // three valves
+  for(var i=0;i<3;i++){ var x=W/2+(i-1)*190, y=470; c.beginPath(); c.arc(x,y,72,0,Math.PI*2); c.fillStyle=i===1?'#E8781E':'rgba(255,255,255,.08)'; c.fill(); c.lineWidth=6; c.strokeStyle='#E8781E'; c.stroke(); c.fillStyle=i===1?'#1f1a17':'#FFF4DC'; c.font='800 70px Fraunces,Georgia,serif'; c.fillText(String(i+1),x,y+25); }
+  c.fillStyle='#FFF4DC'; c.font='800 250px Fraunces,Georgia,serif'; c.fillText(String(score),W/2,860);
+  c.fillStyle='#E8781E'; c.font='800 60px Fraunces,Georgia,serif'; c.fillText('correct in 60 seconds',W/2,950);
+  c.fillStyle='#CFC3AA'; c.font='500 34px Figtree,sans-serif'; c.fillText(LV[level],W/2,1010);
+  c.fillStyle='#E8781E'; c.beginPath(); if(c.roundRect) c.roundRect(170,1100,740,92,46); else c.rect(170,1100,740,92); c.fill();
+  c.fillStyle='#1f1a17'; c.font='700 40px Figtree,sans-serif'; c.fillText('Can you beat it?',W/2,1160);
+  c.fillStyle='#FFF4DC'; c.font='500 30px Figtree,sans-serif'; c.fillText('liortrumpetacademy.github.io/trumpet-fingering-game.html',W/2,1270);
+  var url=cv.toDataURL('image/png'); $('card').src=url; $('card').style.display='block'; $('save').href=url; $('shareRow').hidden=false;
+};
+$('share').onclick=function(){
+  var cv=$('cv'), text='I got '+score+' trumpet fingerings right in 60 seconds ('+LV[level]+'). Can you beat it?', link='https://liortrumpetacademy.github.io/trumpet-fingering-game.html';
+  cv.toBlob(function(b){
+    var f=new File([b],'trumpet-fingering-game.png',{type:'image/png'});
+    if(navigator.canShare && navigator.canShare({files:[f]})){ navigator.share({files:[f],text:text+' '+link}).catch(function(){}); }
+    else if(navigator.share){ navigator.share({text:text,url:link}).catch(function(){}); }
+    else { try{ navigator.clipboard.writeText(text+' '+link); }catch(e){} $('fb').textContent='Link copied. Save the image and post it with the link.'; }
+  });
+};
+})();
+</script>
+<script async="" data-goatcounter="https://liortrumpetacademy.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
