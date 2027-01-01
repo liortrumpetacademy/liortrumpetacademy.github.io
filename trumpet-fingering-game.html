@@ -49,7 +49,7 @@ a{color:var(--brass)}
 .fb{min-height:1.7em;font-weight:700;margin:6px 0 2px}
 .fb.ok{color:var(--ok)}.fb.no{color:var(--off)}
 .valves{display:flex;gap:14px;justify-content:center;margin:14px 0 8px}
-.v{width:78px;height:78px;border-radius:50%;border:3px solid var(--line);background:var(--bg);color:var(--ink);font:800 1.8rem Fraunces,Georgia,serif;cursor:pointer;touch-action:manipulation}
+.valves{gap:10px}.v{width:70px;height:70px;border-radius:50%;border:3px solid var(--line);background:var(--bg);color:var(--ink);font:800 1.8rem Fraunces,Georgia,serif;cursor:pointer;touch-action:manipulation}
 .v.on{background:var(--brass);border-color:var(--brass);color:#fff;transform:translateY(3px)}
 .btn{display:inline-block;font:700 1.05rem Figtree,sans-serif;background:var(--brass);color:#fff;border:none;padding:13px 26px;border-radius:6px;cursor:pointer;margin:8px 4px;text-decoration:none;touch-action:manipulation}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
@@ -71,7 +71,7 @@ footer{color:var(--muted);text-align:center;font-size:.9rem;padding:30px 20px}
 <main>
 <p class="meta">Free practice tools</p>
 <h1>Trumpet Fingering Speed Game</h1>
-<p>A note appears on the staff. Press the valves you need and tap <strong>Play</strong>. For an open note, press no valve and just tap Play. How many fingerings can you get right in 60 seconds?</p>
+<p>A note appears on the staff. Press the valves you need and tap <strong>Play</strong>. For an open note, press <strong>0</strong> and tap Play. How many fingerings can you get right in 60 seconds?</p>
 
 <section class="panel">
 <div class="row" id="levels">
@@ -83,7 +83,7 @@ footer{color:var(--muted);text-align:center;font-size:.9rem;padding:30px 20px}
 <svg id="staff" viewBox="0 0 420 230" aria-label="Note on the staff"></svg>
 <div class="fb" id="fb">&nbsp;</div>
 <div id="game">
-<div class="valves"><button class="v" data-v="1" aria-label="Valve 1">1</button><button class="v" data-v="2" aria-label="Valve 2">2</button><button class="v" data-v="3" aria-label="Valve 3">3</button></div>
+<div class="valves"><button class="v" data-v="0" aria-label="Open, no valves">0</button><button class="v" data-v="1" aria-label="Valve 1">1</button><button class="v" data-v="2" aria-label="Valve 2">2</button><button class="v" data-v="3" aria-label="Valve 3">3</button></div>
 <button class="btn play" id="play">Start the game</button>
 </div>
 <div class="end" id="end">
@@ -100,7 +100,7 @@ footer{color:var(--muted);text-align:center;font-size:.9rem;padding:30px 20px}
 </div>
 </div>
 </section>
-<p class="meta" style="text-align:center">On a computer you can also use the keys 1, 2 and 3 for the valves and Space or Enter for Play.</p>
+<p class="meta" style="text-align:center">On a computer you can also use the keys 0, 1, 2 and 3 for the valves and Space or Enter for Play.</p>
 
 <div class="box"><strong>A wrong answer is not lost.</strong> When you miss, the game shows the right fingering for a moment. Play a round every day for a week and you will know every fingering by heart.</div>
 
@@ -156,8 +156,11 @@ function next(){
   var p=pool(level), m; do{ m=p[Math.floor(Math.random()*p.length)]; }while(m===last && p.length>1);
   last=m; cur={m:m,sp:spell(m)}; svg(cur.sp);
 }
+function tog(k){ var o=document.querySelector('.v[data-v="0"]');
+  if(k==='0'){ var was=o.classList.contains('on'); clearValves(); o.classList.toggle('on',!was); return; }
+  o.classList.remove('on'); pressed[k]=!pressed[k]; document.querySelector('.v[data-v="'+k+'"]').classList.toggle('on',pressed[k]); }
 function clearValves(){ pressed={1:false,2:false,3:false}; document.querySelectorAll('.v').forEach(function(b){b.classList.remove('on');}); }
-function showValves(f){ document.querySelectorAll('.v').forEach(function(b){ b.classList.toggle('on', f.indexOf(b.dataset.v)>=0); }); }
+function showValves(f){ document.querySelectorAll('.v').forEach(function(b){ b.classList.toggle('on', b.dataset.v==='0' ? f==='' : f.indexOf(b.dataset.v)>=0); }); }
 function tone(m,ok){
   try{ var A=window.AudioContext||window.webkitAudioContext; if(!AC) AC=new A(); if(AC.state==='suspended') AC.resume();
     var t=AC.currentTime, o=AC.createOscillator(), g=AC.createGain(), f=AC.createBiquadFilter();
@@ -171,9 +174,9 @@ function answer(){
   if(!playing||lock) return;
   var got=['1','2','3'].filter(function(k){return pressed[k];}).join(''), want=FG[cur.m];
   var nm=cur.sp.l+cur.sp.acc+cur.sp.oct;
-  if(got===want){ score++; $('sc').textContent=score; $('fb').textContent='Right! '+nm+' = '+(want||'open'); $('fb').className='fb ok'; tone(cur.m,true); clearValves(); next(); }
-  else { lock=true; tone(cur.m,false); $('fb').textContent=nm+' is '+(want?want.split('').join('-'):'open (no valves)'); $('fb').className='fb no'; showValves(want);
-    setTimeout(function(){ lock=false; clearValves(); if(playing) next(); },1100); }
+  if(got===want){ score++; $('sc').textContent=score; $('fb').textContent='Right! '+nm+' = '+(want||'0'); $('fb').className='fb ok'; tone(cur.m,true); clearValves(); next(); }
+  else { lock=true; tone(cur.m,false); $('fb').textContent=nm+' is '+(want?want.split('').join('-'):'0 (open)'); $('fb').className='fb no'; showValves(want);
+    setTimeout(function(){ lock=false; clearValves(); $('fb').innerHTML='&nbsp;'; $('fb').className='fb'; if(playing) next(); },1100); }
 }
 function start(){
   score=0; $('sc').textContent=0; playing=true; lock=false; clearValves(); $('end').style.display='none'; $('game').style.display='block';
@@ -192,12 +195,12 @@ function finish(){
 }
 $('play').onclick=function(){ if(!playing) start(); else answer(); };
 document.querySelectorAll('.v').forEach(function(b){
-  b.addEventListener('pointerdown',function(e){ e.preventDefault(); if(!playing||lock) return; var k=b.dataset.v; pressed[k]=!pressed[k]; b.classList.toggle('on',pressed[k]); });
+  b.addEventListener('pointerdown',function(e){ e.preventDefault(); if(!playing||lock) return; tog(b.dataset.v); });
 });
 document.querySelectorAll('.lvl').forEach(function(b){ b.onclick=function(){ if(playing) return; level=parseInt(b.dataset.l); document.querySelectorAll('.lvl').forEach(function(x){x.classList.toggle('on',x===b);}); $('bs').textContent=best(); }; });
 $('again').onclick=start;
 document.addEventListener('keydown',function(e){
-  if(e.key==='1'||e.key==='2'||e.key==='3'){ if(playing&&!lock){ pressed[e.key]=!pressed[e.key]; document.querySelector('.v[data-v="'+e.key+'"]').classList.toggle('on',pressed[e.key]); } }
+  if(e.key==='0'||e.key==='1'||e.key==='2'||e.key==='3'){ if(playing&&!lock) tog(e.key); }
   else if(e.key===' '||e.key==='Enter'){ if(document.activeElement && document.activeElement.tagName==='A') return; e.preventDefault(); if(!playing && $('end').style.display!=='block') start(); else answer(); }
 });
 var LV=['','Level 1 \u00B7 First notes','Level 2 \u00B7 Sharps and flats','Level 3 \u00B7 Full range'];
