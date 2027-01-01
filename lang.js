@@ -2,6 +2,11 @@
    Every language has its own page: /  /ja/  /ko/  /zh-cn/  /zh-tw/
    Texts come from i18n-<lang>.js, purchase links from products.js. */
 (function () {
+  /* cover fix: Book 2 image has a new file name */
+  document.querySelectorAll('img').forEach(function (im) {
+    var s = im.getAttribute('src') || '';
+    if (/(^|\/)advanced%20\(1\)\.jpg$/.test(s)) im.setAttribute('src', s.replace('advanced%20(1).jpg', 'book2-advanced.jpg'));
+  });
   var LANGS = [
     { code: 'en',      name: 'English',  path: '' },
     { code: 'ja',      name: '日本語',    path: 'ja/' },
